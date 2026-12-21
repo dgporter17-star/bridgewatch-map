@@ -37,7 +37,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_d52dfdcb3c3051fb15c243e1b3abaea1 {
+                #map_2dea47b364d66cafb04c7b886d25c904 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -74,7 +74,7 @@
 <body>
     
     
-            <div class="folium-map" id="map_d52dfdcb3c3051fb15c243e1b3abaea1" ></div>
+            <div class="folium-map" id="map_2dea47b364d66cafb04c7b886d25c904" ></div>
         
 </body>
 <script>
@@ -86,7 +86,7 @@
  // "Cannot read properties of undefined (reading '_controlCorners')" and a blank page.  The
  // map's own init is an inline script, so DOMContentLoaded is always later than it.
  function init(){
-  var MAP = map_d52dfdcb3c3051fb15c243e1b3abaea1, LAYERS = {"ARDOT":feature_group_5660473781ead45d85d2b0c3bdfdfda2,"LADOTD":feature_group_b0942eb67713386846751215c505e5eb,"MODOT":feature_group_9a3e270f2c9d9c6237deaac536f27c23,"MDOT_ALT":feature_group_3db28eaf093748deb9a1032cc35b955e,"MSLOCAL":feature_group_572e2f2dad5755ed9ffc739778b39707,"MSAID":feature_group_d06f0147d627389f6dfe4c2762a264bb,"TDOT_ALT":feature_group_61908f5adc19264795bba60201cb5c79}, STATE_OF = {"ARDOT": "AR", "LADOTD": "LA", "MODOT": "MO", "MDOT_ALT": "MS", "MSLOCAL": "MS", "MSAID": "MS", "TDOT_ALT": "TN"}, PANEL = "<div class=\"bw-head\">Filter<b>&#9662;</b></div><div class=\"bw-body\"><div class=\"bw-sec\">State</div><label><input type=\"checkbox\" class=\"bw-st\" value=\"AR\" checked>Arkansas<i>1</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"LA\" checked>Louisiana<i>8</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"MS\" checked>Mississippi<i>12</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"MO\" checked>Missouri<i>19</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"TN\" checked>Tennessee<i>6</i></label><div class=\"bw-sec\">Jurisdiction</div><label><input type=\"checkbox\" class=\"bw-ju\" value=\"ARDOT\" checked>ARDOT<i>1</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"LADOTD\" checked>LADOTD<i>8</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MODOT\" checked>MoDOT<i>19</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MDOT_ALT\" checked>MDOT \u2014 Alt Delivery<i>2</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MSLOCAL\" checked>MS Local<i>3</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MSAID\" checked>MS State Aid<i>7</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"TDOT_ALT\" checked>TDOT \u2014 Alt Delivery<i>6</i></label><div class=\"bw-btns\"><button type=\"button\" data-all=\"1\">All</button><button type=\"button\" data-all=\"0\">None</button></div></div>";
+  var MAP = map_2dea47b364d66cafb04c7b886d25c904, LAYERS = {"ARDOT":feature_group_5365270ee459a7b253e1b86602ae058c,"LADOTD":feature_group_ec2b96d46e9b2d436e7767f77e1c74e0,"MODOT":feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc,"MDOT_ALT":feature_group_4ac6383f1a3c9c39be2727a7e52c325f,"MSLOCAL":feature_group_37c4badd522fc20cb7ed73e7c6da7bb7,"MSAID":feature_group_d24fd0f1e46a6d21bb97ee20c724aa35,"TDOT_ALT":feature_group_884110e4d05b8552ffeda903da0a3707}, STATE_OF = {"ARDOT": "AR", "LADOTD": "LA", "MODOT": "MO", "MDOT_ALT": "MS", "MSLOCAL": "MS", "MSAID": "MS", "TDOT_ALT": "TN"}, PANEL = "<div class=\"bw-head\">Filter<b>&#9662;</b></div><div class=\"bw-body\"><div class=\"bw-sec\">State</div><label><input type=\"checkbox\" class=\"bw-st\" value=\"AR\" checked>Arkansas<i>1</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"LA\" checked>Louisiana<i>8</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"MS\" checked>Mississippi<i>11</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"MO\" checked>Missouri<i>16</i></label><label><input type=\"checkbox\" class=\"bw-st\" value=\"TN\" checked>Tennessee<i>6</i></label><div class=\"bw-sec\">Jurisdiction</div><label><input type=\"checkbox\" class=\"bw-ju\" value=\"ARDOT\" checked>ARDOT<i>1</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"LADOTD\" checked>LADOTD<i>8</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MODOT\" checked>MoDOT<i>16</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MDOT_ALT\" checked>MDOT \u2014 Alt Delivery<i>2</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MSLOCAL\" checked>MS Local<i>3</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"MSAID\" checked>MS State Aid<i>6</i></label><label><input type=\"checkbox\" class=\"bw-ju\" value=\"TDOT_ALT\" checked>TDOT \u2014 Alt Delivery<i>6</i></label><div class=\"bw-btns\"><button type=\"button\" data-all=\"1\">All</button><button type=\"button\" data-all=\"0\">None</button></div></div>";
   var root = null;
   var ctl = L.control({position:'topright'});
   ctl.onAdd = function(){
@@ -142,8 +142,8 @@
  else init();
 })();
     
-            var map_d52dfdcb3c3051fb15c243e1b3abaea1 = L.map(
-                "map_d52dfdcb3c3051fb15c243e1b3abaea1",
+            var map_2dea47b364d66cafb04c7b886d25c904 = L.map(
+                "map_2dea47b364d66cafb04c7b886d25c904",
                 {
                     center: [32.4705814, -90.1422566],
                     crs: L.CRS.EPSG3857,
@@ -155,13 +155,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            L.control.scale().addTo(map_2dea47b364d66cafb04c7b886d25c904);
 
             
 
         
     
-            var tile_layer_f4a9b88cde5c584d78c3d56ff26aedbe = L.tileLayer(
+            var tile_layer_77388e56af3b68a94277c8d499dc2abe = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -178,17 +178,17 @@
             );
         
     
-            tile_layer_f4a9b88cde5c584d78c3d56ff26aedbe.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            tile_layer_77388e56af3b68a94277c8d499dc2abe.addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var marker_8ae3f41972e26e5c92c4540fa4cbcfeb = L.marker(
+            var marker_bba3db2dcecb792aa55bb7d3ff4d1905 = L.marker(
                 [32.4705814, -90.1422566],
                 {
 }
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var icon_ae5eb3c0b93534df14b35d892173156f = L.AwesomeMarkers.icon(
+            var icon_ea38832e16bac6be458f7688cdab9372 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -199,7 +199,7 @@
             );
         
     
-            marker_8ae3f41972e26e5c92c4540fa4cbcfeb.bindTooltip(
+            marker_bba3db2dcecb792aa55bb7d3ff4d1905.bindTooltip(
                 `<div>
                      KEY, LLC — 219 Key Drive, Madison, MS
                  </div>`,
@@ -209,33 +209,33 @@
             );
         
     
-                marker_8ae3f41972e26e5c92c4540fa4cbcfeb.setIcon(icon_ae5eb3c0b93534df14b35d892173156f);
+                marker_bba3db2dcecb792aa55bb7d3ff4d1905.setIcon(icon_ea38832e16bac6be458f7688cdab9372);
             
     
-            var circle_marker_877e01fb001b2db07bbe852c6b87390e = L.circleMarker(
+            var circle_marker_d475dfc6ee594cef0320ec29f36d101c = L.circleMarker(
                 [31.32712, -89.29034],
                 {"bubblingMouseEvents": true, "color": "#7a0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e02424", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-        var popup_dca82d8ee04649e14c0217e53369a9cc = L.popup({
+        var popup_22cadaf815095d8beadaf31737094413 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_4d10f8624efc487d16ca353972438947 = $(`<div id="html_4d10f8624efc487d16ca353972438947" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Hattiesburg, MS</div>`)[0];
-                popup_dca82d8ee04649e14c0217e53369a9cc.setContent(html_4d10f8624efc487d16ca353972438947);
+                var html_753a8c4b4a85cc4f8dde64bc0ef8e693 = $(`<div id="html_753a8c4b4a85cc4f8dde64bc0ef8e693" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Hattiesburg, MS</div>`)[0];
+                popup_22cadaf815095d8beadaf31737094413.setContent(html_753a8c4b4a85cc4f8dde64bc0ef8e693);
             
         
 
-        circle_marker_877e01fb001b2db07bbe852c6b87390e.bindPopup(popup_dca82d8ee04649e14c0217e53369a9cc)
+        circle_marker_d475dfc6ee594cef0320ec29f36d101c.bindPopup(popup_22cadaf815095d8beadaf31737094413)
         ;
 
         
     
     
-            circle_marker_877e01fb001b2db07bbe852c6b87390e.bindTooltip(
+            circle_marker_d475dfc6ee594cef0320ec29f36d101c.bindTooltip(
                 `<div>
                      KEY satellite office — Hattiesburg, MS
                  </div>`,
@@ -245,30 +245,30 @@
             );
         
     
-            var circle_marker_55d9d274414c228d091df722b4987a7a = L.circleMarker(
+            var circle_marker_ba67b27ec5ede6632e039306424d5c1f = L.circleMarker(
                 [35.14603, -90.05178],
                 {"bubblingMouseEvents": true, "color": "#7a0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e02424", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-        var popup_7ce288e80af8c96b8c91fae1f3b36e48 = L.popup({
+        var popup_6f195d706f3542b7d3cfbda171b0b1ae = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_8104fd5624aa153a38be25285ff0d9d9 = $(`<div id="html_8104fd5624aa153a38be25285ff0d9d9" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Memphis, TN</div>`)[0];
-                popup_7ce288e80af8c96b8c91fae1f3b36e48.setContent(html_8104fd5624aa153a38be25285ff0d9d9);
+                var html_7209e95faa62b38210b1b15441c0d46e = $(`<div id="html_7209e95faa62b38210b1b15441c0d46e" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Memphis, TN</div>`)[0];
+                popup_6f195d706f3542b7d3cfbda171b0b1ae.setContent(html_7209e95faa62b38210b1b15441c0d46e);
             
         
 
-        circle_marker_55d9d274414c228d091df722b4987a7a.bindPopup(popup_7ce288e80af8c96b8c91fae1f3b36e48)
+        circle_marker_ba67b27ec5ede6632e039306424d5c1f.bindPopup(popup_6f195d706f3542b7d3cfbda171b0b1ae)
         ;
 
         
     
     
-            circle_marker_55d9d274414c228d091df722b4987a7a.bindTooltip(
+            circle_marker_ba67b27ec5ede6632e039306424d5c1f.bindTooltip(
                 `<div>
                      KEY satellite office — Memphis, TN
                  </div>`,
@@ -278,30 +278,30 @@
             );
         
     
-            var circle_marker_21739d506fa126e1438c420378bc65e5 = L.circleMarker(
+            var circle_marker_24f07fc0846a7c3d78bb65f6dc21cefb = L.circleMarker(
                 [31.56041, -91.40317],
                 {"bubblingMouseEvents": true, "color": "#7a0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e02424", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-        var popup_534fff10774f8fb716a5485ad185eb2e = L.popup({
+        var popup_fc43099dd6e7c2306139bbda395fa470 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_a453b6eeb9275cf7d783334038e8e00b = $(`<div id="html_a453b6eeb9275cf7d783334038e8e00b" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Natchez, MS</div>`)[0];
-                popup_534fff10774f8fb716a5485ad185eb2e.setContent(html_a453b6eeb9275cf7d783334038e8e00b);
+                var html_34cc74f7ef24c00c8a18c6febf013764 = $(`<div id="html_34cc74f7ef24c00c8a18c6febf013764" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Natchez, MS</div>`)[0];
+                popup_fc43099dd6e7c2306139bbda395fa470.setContent(html_34cc74f7ef24c00c8a18c6febf013764);
             
         
 
-        circle_marker_21739d506fa126e1438c420378bc65e5.bindPopup(popup_534fff10774f8fb716a5485ad185eb2e)
+        circle_marker_24f07fc0846a7c3d78bb65f6dc21cefb.bindPopup(popup_fc43099dd6e7c2306139bbda395fa470)
         ;
 
         
     
     
-            circle_marker_21739d506fa126e1438c420378bc65e5.bindTooltip(
+            circle_marker_24f07fc0846a7c3d78bb65f6dc21cefb.bindTooltip(
                 `<div>
                      KEY satellite office — Natchez, MS
                  </div>`,
@@ -311,30 +311,30 @@
             );
         
     
-            var circle_marker_e28725839756dd838afb33c4f841622f = L.circleMarker(
+            var circle_marker_81c6818fed153d31890efa26dcf1bcc0 = L.circleMarker(
                 [38.5132, -90.44006],
                 {"bubblingMouseEvents": true, "color": "#7a0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e02424", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-        var popup_f2d7ff3c1f50d19c979fabdb8e0b2c62 = L.popup({
+        var popup_0bf6338f063ab925cb161decf55e37d1 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_bb1ed3fd0ee378a2d87bcbe79946dbe2 = $(`<div id="html_bb1ed3fd0ee378a2d87bcbe79946dbe2" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Fenton, MO</div>`)[0];
-                popup_f2d7ff3c1f50d19c979fabdb8e0b2c62.setContent(html_bb1ed3fd0ee378a2d87bcbe79946dbe2);
+                var html_9544814039b51651aa550fd7f578be9d = $(`<div id="html_9544814039b51651aa550fd7f578be9d" style="width: 100.0%; height: 100.0%;"><b>KEY satellite office</b><br>Fenton, MO</div>`)[0];
+                popup_0bf6338f063ab925cb161decf55e37d1.setContent(html_9544814039b51651aa550fd7f578be9d);
             
         
 
-        circle_marker_e28725839756dd838afb33c4f841622f.bindPopup(popup_f2d7ff3c1f50d19c979fabdb8e0b2c62)
+        circle_marker_81c6818fed153d31890efa26dcf1bcc0.bindPopup(popup_0bf6338f063ab925cb161decf55e37d1)
         ;
 
         
     
     
-            circle_marker_e28725839756dd838afb33c4f841622f.bindTooltip(
+            circle_marker_81c6818fed153d31890efa26dcf1bcc0.bindTooltip(
                 `<div>
                      KEY satellite office — Fenton, MO
                  </div>`,
@@ -344,13 +344,13 @@
             );
         
     
-            var circle_374dcc5acad2c9ebac0166810b087936 = L.circle(
+            var circle_7bea9067a968262b5cd82da73df2f87d = L.circle(
                 [32.4705814, -90.1422566],
                 {"bubblingMouseEvents": true, "color": "#12477e", "dashArray": "12,8", "dashOffset": null, "fill": false, "fillColor": "#12477e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.95, "radius": 241401.0, "stroke": true, "weight": 3.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            circle_374dcc5acad2c9ebac0166810b087936.bindTooltip(
+            circle_7bea9067a968262b5cd82da73df2f87d.bindTooltip(
                 `<div>
                      150 miles from Madison
                  </div>`,
@@ -360,14 +360,14 @@
             );
         
     
-            var marker_a40c6893056accdd0b47704f2e7f912e = L.marker(
+            var marker_88e68c1a200f97f90b1ce9eddf54935e = L.marker(
                 [34.64449444347826, -90.1422566],
                 {
 }
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var div_icon_4544113b3d9ed55a38bbfe4613b1482f = L.divIcon({
+            var div_icon_fb70f9d294dcb83cddd7364246dd349a = L.divIcon({
   "html": "\u003cdiv style=\"font-size:12px;font-weight:800;color:#12477e;background:rgba(255,255,255,0.9);border:1.5px solid #12477e;border-radius:10px;text-align:center;line-height:17px;\"\u003e150 mi\u003c/div\u003e",
   "iconSize": [66, 20],
   "iconAnchor": [33, 10],
@@ -375,16 +375,16 @@
 });
         
     
-                marker_a40c6893056accdd0b47704f2e7f912e.setIcon(div_icon_4544113b3d9ed55a38bbfe4613b1482f);
+                marker_88e68c1a200f97f90b1ce9eddf54935e.setIcon(div_icon_fb70f9d294dcb83cddd7364246dd349a);
             
     
-            var circle_d7f6ad5e10f646f44a46de4a00aa6abb = L.circle(
+            var circle_09ec78511f7b6704ce7477110b006acb = L.circle(
                 [32.4705814, -90.1422566],
                 {"bubblingMouseEvents": true, "color": "#12477e", "dashArray": "12,8", "dashOffset": null, "fill": false, "fillColor": "#12477e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.95, "radius": 482802.0, "stroke": true, "weight": 3.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            circle_d7f6ad5e10f646f44a46de4a00aa6abb.bindTooltip(
+            circle_09ec78511f7b6704ce7477110b006acb.bindTooltip(
                 `<div>
                      300 miles from Madison
                  </div>`,
@@ -394,14 +394,14 @@
             );
         
     
-            var marker_a34915255a7930615ec7d400828dbbf6 = L.marker(
+            var marker_0853ef82363765a7c3730b0686eee6e5 = L.marker(
                 [36.818407486956524, -90.1422566],
                 {
 }
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var div_icon_5ec1b65905de8604fe3ed5016a6a4dca = L.divIcon({
+            var div_icon_3bab0e7996f92477649b1796f71d8208 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:12px;font-weight:800;color:#12477e;background:rgba(255,255,255,0.9);border:1.5px solid #12477e;border-radius:10px;text-align:center;line-height:17px;\"\u003e300 mi\u003c/div\u003e",
   "iconSize": [66, 20],
   "iconAnchor": [33, 10],
@@ -409,16 +409,16 @@
 });
         
     
-                marker_a34915255a7930615ec7d400828dbbf6.setIcon(div_icon_5ec1b65905de8604fe3ed5016a6a4dca);
+                marker_0853ef82363765a7c3730b0686eee6e5.setIcon(div_icon_3bab0e7996f92477649b1796f71d8208);
             
     
-            var circle_3adcd206032cf63ea32fa026ec26d8db = L.circle(
+            var circle_0cd92c04de53e8935c01621d2c90af0c = L.circle(
                 [32.4705814, -90.1422566],
                 {"bubblingMouseEvents": true, "color": "#12477e", "dashArray": "12,8", "dashOffset": null, "fill": false, "fillColor": "#12477e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.95, "radius": 724203.0, "stroke": true, "weight": 3.5}
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            circle_3adcd206032cf63ea32fa026ec26d8db.bindTooltip(
+            circle_0cd92c04de53e8935c01621d2c90af0c.bindTooltip(
                 `<div>
                      450 miles from Madison
                  </div>`,
@@ -428,14 +428,14 @@
             );
         
     
-            var marker_63f3cbfb40b7b7acb6473088d6d7d634 = L.marker(
+            var marker_44740e530b85c5f9943bb8baeae5a5aa = L.marker(
                 [38.99232053043478, -90.1422566],
                 {
 }
-            ).addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            ).addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var div_icon_ef7e04108ef02bd2628f8476f72e3b81 = L.divIcon({
+            var div_icon_cadacffe1336152e419f8d5176c77086 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:12px;font-weight:800;color:#12477e;background:rgba(255,255,255,0.9);border:1.5px solid #12477e;border-radius:10px;text-align:center;line-height:17px;\"\u003e450 mi\u003c/div\u003e",
   "iconSize": [66, 20],
   "iconAnchor": [33, 10],
@@ -443,23 +443,23 @@
 });
         
     
-                marker_63f3cbfb40b7b7acb6473088d6d7d634.setIcon(div_icon_ef7e04108ef02bd2628f8476f72e3b81);
+                marker_44740e530b85c5f9943bb8baeae5a5aa.setIcon(div_icon_cadacffe1336152e419f8d5176c77086);
             
     
-            var feature_group_d06f0147d627389f6dfe4c2762a264bb = L.featureGroup(
+            var feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_a63d1cb038d1727eb943b41bde30ab7d = L.marker(
-                [32.40197, -89.11841],
+            var marker_b19a50b80f9a95c5a9cd38bd2ba8a676 = L.marker(
+                [40.09572, -95.21907],
                 {
 }
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_ae02d2c15cb2468801c6de98b312b35f = L.AwesomeMarkers.icon(
+            var icon_6d1b9ca93f45ef9b5fee2a4cf7be4be4 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -470,26 +470,26 @@
             );
         
     
-        var popup_1101bbb58ae1fc3d527223889d3f92c2 = L.popup({
+        var popup_2538d8ff93f820ab1341ce02797e6c9c = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_7a2eaf9da165a8f52ab60f8593323be8 = $(`<div id="html_7a2eaf9da165a8f52ab60f8593323be8" style="width: 100.0%; height: 100.0%;"><b>0.161 mi. of Bridge and Gravel Approaches</b><br><b>LSBP-51(16)</b> &middot; Newton (MSAID) &middot; ~60 mi<br>Bids 2026-12-18<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-51(16).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_1101bbb58ae1fc3d527223889d3f92c2.setContent(html_7a2eaf9da165a8f52ab60f8593323be8);
+                var html_679d5ef4cdf28766210ed7f1913e518e = $(`<div id="html_679d5ef4cdf28766210ed7f1913e518e" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over the Tarkio River, 2.9 miles west of Spur 111, west of Craig, the total length of improvement being 0.298 m</b><br><b>A01 JNW0056</b> &middot; Holt (MODOT) &middot; ~598 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23277?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_2538d8ff93f820ab1341ce02797e6c9c.setContent(html_679d5ef4cdf28766210ed7f1913e518e);
             
         
 
-        marker_a63d1cb038d1727eb943b41bde30ab7d.bindPopup(popup_1101bbb58ae1fc3d527223889d3f92c2)
+        marker_b19a50b80f9a95c5a9cd38bd2ba8a676.bindPopup(popup_2538d8ff93f820ab1341ce02797e6c9c)
         ;
 
         
     
     
-            marker_a63d1cb038d1727eb943b41bde30ab7d.bindTooltip(
+            marker_b19a50b80f9a95c5a9cd38bd2ba8a676.bindTooltip(
                 `<div>
-                     LSBP-51(16) &middot; Newton ~60 mi
+                     A01 JNW0056 &middot; Holt ~598 mi
                  </div>`,
                 {
   "sticky": true,
@@ -497,17 +497,17 @@
             );
         
     
-                marker_a63d1cb038d1727eb943b41bde30ab7d.setIcon(icon_ae02d2c15cb2468801c6de98b312b35f);
+                marker_b19a50b80f9a95c5a9cd38bd2ba8a676.setIcon(icon_6d1b9ca93f45ef9b5fee2a4cf7be4be4);
             
     
-            var marker_4cb62444ed54a065c2457ece823a4759 = L.marker(
-                [33.07872, -89.03739],
+            var marker_fe5479492a1a375a8a895ca55812bda9 = L.marker(
+                [40.34562, -93.99258],
                 {
 }
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_f59576e555fcc03e5017fdda556ba39d = L.AwesomeMarkers.icon(
+            var icon_1d2b34121132fbfcc11ecc41442a35cc = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -518,26 +518,26 @@
             );
         
     
-        var popup_3633fa313abddb6be848176ae438f6f3 = L.popup({
+        var popup_a3ec35fd3304d3224e1bb00bf96f3ab1 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_a8dc50c696c552ba1601abc7243d2377 = $(`<div id="html_a8dc50c696c552ba1601abc7243d2377" style="width: 100.0%; height: 100.0%;"><b>0.142 mi. of Box Bridge and Gravel Approaches</b><br><b>LSBP-80(15)</b> &middot; Winston (MSAID) &middot; ~77 mi<br>Bids 2027-02-01<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-80(15).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_3633fa313abddb6be848176ae438f6f3.setContent(html_a8dc50c696c552ba1601abc7243d2377);
+                var html_e1e6b2ed8646a3c0703479aacc8c4470 = $(`<div id="html_e1e6b2ed8646a3c0703479aacc8c4470" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Zadie Branch North of Eagleville, the total length of improvement being 0.058 miles.</b><br><b>A02 JNW0057</b> &middot; Harrison (MODOT) &middot; ~585 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23457?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_a3ec35fd3304d3224e1bb00bf96f3ab1.setContent(html_e1e6b2ed8646a3c0703479aacc8c4470);
             
         
 
-        marker_4cb62444ed54a065c2457ece823a4759.bindPopup(popup_3633fa313abddb6be848176ae438f6f3)
+        marker_fe5479492a1a375a8a895ca55812bda9.bindPopup(popup_a3ec35fd3304d3224e1bb00bf96f3ab1)
         ;
 
         
     
     
-            marker_4cb62444ed54a065c2457ece823a4759.bindTooltip(
+            marker_fe5479492a1a375a8a895ca55812bda9.bindTooltip(
                 `<div>
-                     LSBP-80(15) &middot; Winston ~77 mi
+                     A02 JNW0057 &middot; Harrison ~585 mi
                  </div>`,
                 {
   "sticky": true,
@@ -545,659 +545,17 @@
             );
         
     
-                marker_4cb62444ed54a065c2457ece823a4759.setIcon(icon_f59576e555fcc03e5017fdda556ba39d);
+                marker_fe5479492a1a375a8a895ca55812bda9.setIcon(icon_1d2b34121132fbfcc11ecc41442a35cc);
             
     
-            var marker_6251745c219c29bd76c8ca1fc3b42e39 = L.marker(
-                [32.63437, -90.03416],
+            var marker_3f0fb38e8d78ede56bab1305ce3b7f81 = L.marker(
+                [38.72737, -93.28521],
                 {
 }
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_8ca978d1c75720f003ab8387532f90fc = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_8767e4831dd25081edc6c9eeb1371852 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_48c13f93f6ff19aebd0c4a142e0ef5d9 = $(`<div id="html_48c13f93f6ff19aebd0c4a142e0ef5d9" style="width: 100.0%; height: 100.0%;"><b>0.074 mi. of Bridge and Approaches</b><br><b>SABP-45(01)</b> &middot; Madison (MSAID) &middot; ~13 mi<br>Bids 2027-02-09<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SABP-45(01).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_8767e4831dd25081edc6c9eeb1371852.setContent(html_48c13f93f6ff19aebd0c4a142e0ef5d9);
-            
-        
-
-        marker_6251745c219c29bd76c8ca1fc3b42e39.bindPopup(popup_8767e4831dd25081edc6c9eeb1371852)
-        ;
-
-        
-    
-    
-            marker_6251745c219c29bd76c8ca1fc3b42e39.bindTooltip(
-                `<div>
-                     SABP-45(01) &middot; Madison ~13 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_6251745c219c29bd76c8ca1fc3b42e39.setIcon(icon_8ca978d1c75720f003ab8387532f90fc);
-            
-    
-            var marker_e8233d9aa451dc6d8c287809b2a08dfb = L.marker(
-                [31.63333, -89.5489],
-                {
-}
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
-        
-    
-            var icon_161b83ab99a8e4c5e7aa2b58aabd874d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_a743b7c8ad19864ec2894d7223fa5529 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_86c311dc2088fc9494b509c00669103b = $(`<div id="html_86c311dc2088fc9494b509c00669103b" style="width: 100.0%; height: 100.0%;"><b>0.193 mi. of Bridge and Gravel Approaches</b><br><b>LSBP-16(26)</b> &middot; Covington (MSAID) &middot; ~67 mi<br>Bids 2027-01-04<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-16(26).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_a743b7c8ad19864ec2894d7223fa5529.setContent(html_86c311dc2088fc9494b509c00669103b);
-            
-        
-
-        marker_e8233d9aa451dc6d8c287809b2a08dfb.bindPopup(popup_a743b7c8ad19864ec2894d7223fa5529)
-        ;
-
-        
-    
-    
-            marker_e8233d9aa451dc6d8c287809b2a08dfb.bindTooltip(
-                `<div>
-                     LSBP-16(26) &middot; Covington ~67 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_e8233d9aa451dc6d8c287809b2a08dfb.setIcon(icon_161b83ab99a8e4c5e7aa2b58aabd874d);
-            
-    
-            var marker_dd8aabbf146899e9d0e4010c0ff61f8a = L.marker(
-                [34.36521, -89.96307],
-                {
-}
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
-        
-    
-            var icon_67213398eaba57799adc0bf9f11f1c1b = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_9f26a3ecede6a7a0d068b8555d11dcf6 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_7079a5716622f866e398a431d261d67d = $(`<div id="html_7079a5716622f866e398a431d261d67d" style="width: 100.0%; height: 100.0%;"><b>0.136 mi. of Bridge and Approaches</b><br><b>SABP-54(01)</b> &middot; Panola (MSAID) &middot; ~131 mi<br>Bids 2027-01-08<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SABP-54(01).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_9f26a3ecede6a7a0d068b8555d11dcf6.setContent(html_7079a5716622f866e398a431d261d67d);
-            
-        
-
-        marker_dd8aabbf146899e9d0e4010c0ff61f8a.bindPopup(popup_9f26a3ecede6a7a0d068b8555d11dcf6)
-        ;
-
-        
-    
-    
-            marker_dd8aabbf146899e9d0e4010c0ff61f8a.bindTooltip(
-                `<div>
-                     SABP-54(01) &middot; Panola ~131 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_dd8aabbf146899e9d0e4010c0ff61f8a.setIcon(icon_67213398eaba57799adc0bf9f11f1c1b);
-            
-    
-            var marker_2df29542cbd446509c1e021d22fce283 = L.marker(
-                [33.54979, -90.29493],
-                {
-}
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
-        
-    
-            var icon_36ec59a2bd455e5db62ca90005f02337 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_1fdb20d5c689b3b98623670d7b7308fc = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_db14e83e8850eb291961caf52574f1e2 = $(`<div id="html_db14e83e8850eb291961caf52574f1e2" style="width: 100.0%; height: 100.0%;"><b>0.181 mi. of Bridge and Approaches</b><br><b>SAP-42(69)</b> &middot; Leflore (MSAID) &middot; ~75 mi<br>Bids 2027-01-11<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SAP-42(69).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_1fdb20d5c689b3b98623670d7b7308fc.setContent(html_db14e83e8850eb291961caf52574f1e2);
-            
-        
-
-        marker_2df29542cbd446509c1e021d22fce283.bindPopup(popup_1fdb20d5c689b3b98623670d7b7308fc)
-        ;
-
-        
-    
-    
-            marker_2df29542cbd446509c1e021d22fce283.bindTooltip(
-                `<div>
-                     SAP-42(69) &middot; Leflore ~75 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_2df29542cbd446509c1e021d22fce283.setIcon(icon_36ec59a2bd455e5db62ca90005f02337);
-            
-    
-            var marker_d47ddb53c5549c458b6e3864ba7592c5 = L.marker(
-                [31.20393, -90.79554],
-                {
-}
-            ).addTo(feature_group_d06f0147d627389f6dfe4c2762a264bb);
-        
-    
-            var icon_b9fcedfc741f5bfdfef208c1bbbb8e8f = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_cbe01383ceae6168f87a1fe6984086c4 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_f09759338b2f20f19358af5d4dd087cf = $(`<div id="html_f09759338b2f20f19358af5d4dd087cf" style="width: 100.0%; height: 100.0%;"><b>0.161 mi. of Bridge and Gravel Approaches</b><br><b>LSBP-03(27)</b> &middot; Amite (MSAID) &middot; ~96 mi<br>Bids 2027-02-01<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-03(27).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_cbe01383ceae6168f87a1fe6984086c4.setContent(html_f09759338b2f20f19358af5d4dd087cf);
-            
-        
-
-        marker_d47ddb53c5549c458b6e3864ba7592c5.bindPopup(popup_cbe01383ceae6168f87a1fe6984086c4)
-        ;
-
-        
-    
-    
-            marker_d47ddb53c5549c458b6e3864ba7592c5.bindTooltip(
-                `<div>
-                     LSBP-03(27) &middot; Amite ~96 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_d47ddb53c5549c458b6e3864ba7592c5.setIcon(icon_b9fcedfc741f5bfdfef208c1bbbb8e8f);
-            
-    
-            feature_group_d06f0147d627389f6dfe4c2762a264bb.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
-        
-    
-            var feature_group_b0942eb67713386846751215c505e5eb = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var marker_11a6fad68d43cd3809ed1654284f1d1e = L.marker(
-                [30.54393, -91.09313],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_05db5088fa70ac394a75c1f783bd3f32 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "orange",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_44d85e45451e3598b71c1e647353e02a = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_7da94c307f19097c9fb9a05b96aeb800 = $(`<div id="html_7da94c307f19097c9fb9a05b96aeb800" style="width: 100.0%; height: 100.0%;"><b>LA 327-S: BAYOU FOUNTAIN</b><br><b>H.002337.6</b> &middot; East Baton Rouge (LADOTD) &middot; ~144 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_0:~:text=LA%20327-S%3A%20BAYOU%20FOUNTAIN' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_44d85e45451e3598b71c1e647353e02a.setContent(html_7da94c307f19097c9fb9a05b96aeb800);
-            
-        
-
-        marker_11a6fad68d43cd3809ed1654284f1d1e.bindPopup(popup_44d85e45451e3598b71c1e647353e02a)
-        ;
-
-        
-    
-    
-            marker_11a6fad68d43cd3809ed1654284f1d1e.bindTooltip(
-                `<div>
-                     H.002337.6 &middot; East Baton Rouge ~144 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_11a6fad68d43cd3809ed1654284f1d1e.setIcon(icon_05db5088fa70ac394a75c1f783bd3f32);
-            
-    
-            var marker_5b2a8dc8ac76e267e9e3be8531c0e955 = L.marker(
-                [30.20644, -90.9125],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_a729bfe549759c3a66e612e1e7d9226d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_324e8ec54b7e381f1684a9861ba679ec = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_8448e1965ba7a1fc4629311cc945b100 = $(`<div id="html_8448e1965ba7a1fc4629311cc945b100" style="width: 100.0%; height: 100.0%;"><b>LA 933: HENDERSON BAYOU BRIDGE</b><br><b>H.012607.6</b> &middot; Ascension (LADOTD) &middot; ~163 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_2:~:text=LA%20933%3A%20HENDERSON%20BAYOU%20BRIDGE' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_324e8ec54b7e381f1684a9861ba679ec.setContent(html_8448e1965ba7a1fc4629311cc945b100);
-            
-        
-
-        marker_5b2a8dc8ac76e267e9e3be8531c0e955.bindPopup(popup_324e8ec54b7e381f1684a9861ba679ec)
-        ;
-
-        
-    
-    
-            marker_5b2a8dc8ac76e267e9e3be8531c0e955.bindTooltip(
-                `<div>
-                     H.012607.6 &middot; Ascension ~163 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_5b2a8dc8ac76e267e9e3be8531c0e955.setIcon(icon_a729bfe549759c3a66e612e1e7d9226d);
-            
-    
-            var marker_79acb0fe4fd84d70f2c516c25a37270b = L.marker(
-                [29.33413, -90.84367],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_6ba36b9a58de50ba5baca08b5d8c2140 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_67583c272e7d5ba8b3accb70f83fd0a3 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_332038219a6f53073ccc81839e234637 = $(`<div id="html_332038219a6f53073ccc81839e234637" style="width: 100.0%; height: 100.0%;"><b>COUNTRY ESTATES DR. OVER ST. LOUIS BAYOU</b><br><b>H.013199.6</b> &middot; Terrebonne (LADOTD) &middot; ~221 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_3:~:text=COUNTRY%20ESTATES%20DR.%20OVER%20ST.%20LOUIS%20BAYOU' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_67583c272e7d5ba8b3accb70f83fd0a3.setContent(html_332038219a6f53073ccc81839e234637);
-            
-        
-
-        marker_79acb0fe4fd84d70f2c516c25a37270b.bindPopup(popup_67583c272e7d5ba8b3accb70f83fd0a3)
-        ;
-
-        
-    
-    
-            marker_79acb0fe4fd84d70f2c516c25a37270b.bindTooltip(
-                `<div>
-                     H.013199.6 &middot; Terrebonne ~221 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_79acb0fe4fd84d70f2c516c25a37270b.setIcon(icon_6ba36b9a58de50ba5baca08b5d8c2140);
-            
-    
-            var marker_2e5146e85c32f030ad40727d5133edf4 = L.marker(
-                [30.82254, -90.70831],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_402f2991c674ab31291cc36b4479c744 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_f19507f1f84251d6a2870dfbdd1a622b = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_0709f1bfa67e1622c5d907f4611f31ed = $(`<div id="html_0709f1bfa67e1622c5d907f4611f31ed" style="width: 100.0%; height: 100.0%;"><b>LA 10 SPUR, LA 1042: BRS NEAR GREENSBURG</b><br><b>H.013982.6</b> &middot; St. Helena (LADOTD) &middot; ~119 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_5:~:text=LA%2010%20SPUR%2C%20LA%201042%3A%20BRS%20NEAR%20GREENSBURG' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_f19507f1f84251d6a2870dfbdd1a622b.setContent(html_0709f1bfa67e1622c5d907f4611f31ed);
-            
-        
-
-        marker_2e5146e85c32f030ad40727d5133edf4.bindPopup(popup_f19507f1f84251d6a2870dfbdd1a622b)
-        ;
-
-        
-    
-    
-            marker_2e5146e85c32f030ad40727d5133edf4.bindTooltip(
-                `<div>
-                     H.013982.6 &middot; St. Helena ~119 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_2e5146e85c32f030ad40727d5133edf4.setIcon(icon_402f2991c674ab31291cc36b4479c744);
-            
-    
-            var marker_1db0a4a15ab7f4e7f7f5d0b66d1fe3cd = L.marker(
-                [30.2915, -92.41104],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_64dc66528d9f0f71a2f0d6703fa93795 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_1cf7d6d997ba33f8b65390e10460cd7a = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_1c8af10bbf2c8b763443bcfc8a39bec6 = $(`<div id="html_1c8af10bbf2c8b763443bcfc8a39bec6" style="width: 100.0%; height: 100.0%;"><b>LA 3116: CREEK BRIDGES</b><br><b>H.016312.6</b> &middot; Acadia (LADOTD) &middot; ~201 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_11:~:text=LA%203116%3A%20CREEK%20BRIDGES' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_1cf7d6d997ba33f8b65390e10460cd7a.setContent(html_1c8af10bbf2c8b763443bcfc8a39bec6);
-            
-        
-
-        marker_1db0a4a15ab7f4e7f7f5d0b66d1fe3cd.bindPopup(popup_1cf7d6d997ba33f8b65390e10460cd7a)
-        ;
-
-        
-    
-    
-            marker_1db0a4a15ab7f4e7f7f5d0b66d1fe3cd.bindTooltip(
-                `<div>
-                     H.016312.6 &middot; Acadia ~201 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_1db0a4a15ab7f4e7f7f5d0b66d1fe3cd.setIcon(icon_64dc66528d9f0f71a2f0d6703fa93795);
-            
-    
-            var marker_ac3ff32acb8a02c56a124f9201374679 = L.marker(
-                [32.30429, -92.5617],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_d748348b8be862137b167749de6d516a = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_c036b49ba1412436a1573bcb02bd810b = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_72270f06ef121e365e33050df37354f2 = $(`<div id="html_72270f06ef121e365e33050df37354f2" style="width: 100.0%; height: 100.0%;"><b>LA 542: CREEK BRIDGES</b><br><b>H.016319.6</b> &middot; Jackson (LADOTD) &middot; ~142 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_12:~:text=LA%20542%3A%20CREEK%20BRIDGES' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_c036b49ba1412436a1573bcb02bd810b.setContent(html_72270f06ef121e365e33050df37354f2);
-            
-        
-
-        marker_ac3ff32acb8a02c56a124f9201374679.bindPopup(popup_c036b49ba1412436a1573bcb02bd810b)
-        ;
-
-        
-    
-    
-            marker_ac3ff32acb8a02c56a124f9201374679.bindTooltip(
-                `<div>
-                     H.016319.6 &middot; Jackson ~142 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_ac3ff32acb8a02c56a124f9201374679.setIcon(icon_d748348b8be862137b167749de6d516a);
-            
-    
-            var marker_77380d814ff318ae3bb50355eabe0055 = L.marker(
-                [30.41002, -89.95196],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_727e50fa37e9d1f0c32e53e0a69a5d00 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_1949974552b779660d03b6b24922945c = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_18c89e61ebd8bc1cef5fb1704fd83a98 = $(`<div id="html_18c89e61ebd8bc1cef5fb1704fd83a98" style="width: 100.0%; height: 100.0%;"><b>LA 36: DRAIN BRIDGE</b><br><b>H.016326.6</b> &middot; St. Tammany (LADOTD) &middot; ~143 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_13:~:text=LA%2036%3A%20DRAIN%20BRIDGE' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_1949974552b779660d03b6b24922945c.setContent(html_18c89e61ebd8bc1cef5fb1704fd83a98);
-            
-        
-
-        marker_77380d814ff318ae3bb50355eabe0055.bindPopup(popup_1949974552b779660d03b6b24922945c)
-        ;
-
-        
-    
-    
-            marker_77380d814ff318ae3bb50355eabe0055.bindTooltip(
-                `<div>
-                     H.016326.6 &middot; St. Tammany ~143 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_77380d814ff318ae3bb50355eabe0055.setIcon(icon_727e50fa37e9d1f0c32e53e0a69a5d00);
-            
-    
-            var marker_dd0778eb6450073a710444026c02e831 = L.marker(
-                [31.66652, -91.8467],
-                {
-}
-            ).addTo(feature_group_b0942eb67713386846751215c505e5eb);
-        
-    
-            var icon_617957c5a4053af668d4c0d4cc42b52d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "orange",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0c4a64cec8764dd93ac92647046fdf36 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_e515e050ffa53d8c1aa82c634ee08e1f = $(`<div id="html_e515e050ffa53d8c1aa82c634ee08e1f" style="width: 100.0%; height: 100.0%;"><b>LA 124: LARTO LAKE BR AND GRADE RAISING</b><br><b>H.016481.6</b> &middot; Catahoula (LADOTD) &middot; ~114 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_15:~:text=LA%20124%3A%20LARTO%20LAKE%20BR%20AND%20GRADE%20RAISING' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_0c4a64cec8764dd93ac92647046fdf36.setContent(html_e515e050ffa53d8c1aa82c634ee08e1f);
-            
-        
-
-        marker_dd0778eb6450073a710444026c02e831.bindPopup(popup_0c4a64cec8764dd93ac92647046fdf36)
-        ;
-
-        
-    
-    
-            marker_dd0778eb6450073a710444026c02e831.bindTooltip(
-                `<div>
-                     H.016481.6 &middot; Catahoula ~114 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_dd0778eb6450073a710444026c02e831.setIcon(icon_617957c5a4053af668d4c0d4cc42b52d);
-            
-    
-            feature_group_b0942eb67713386846751215c505e5eb.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
-        
-    
-            var feature_group_9a3e270f2c9d9c6237deaac536f27c23 = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var marker_b6cfdf62b74cdcfa118152c013682251 = L.marker(
-                [39.98886, -94.80355],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_1fe923119af8f286fb3db1746833bbfb = L.AwesomeMarkers.icon(
+            var icon_694d112a73cfc3f75343ddcef6857bd6 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1208,26 +566,26 @@
             );
         
     
-        var popup_5c7f1a3f9886b09d5684fece433aa242 = L.popup({
+        var popup_c7ded7c7fc3644bd0c8b08b2e964399e = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_5d63293c6afd0f62f39b84c94a1572b1 = $(`<div id="html_5d63293c6afd0f62f39b84c94a1572b1" style="width: 100.0%; height: 100.0%;"><b>Bridge deck replacement over One Hundred and Two River 0.8 mile west of Bolckow, the total length of improvement being 0.09 miles.</b><br><b>A01 JNW0047</b> &middot; Andrew (MODOT) &middot; ~581 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23035?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_5c7f1a3f9886b09d5684fece433aa242.setContent(html_5d63293c6afd0f62f39b84c94a1572b1);
+                var html_35b31ffa12687efaca13826cc1e111b1 = $(`<div id="html_35b31ffa12687efaca13826cc1e111b1" style="width: 100.0%; height: 100.0%;"><b>2 Bridge deck replacements over Muddy Creek in Sedalia, the total length of improvement being 0.472 miles.</b><br><b>C01 J3P3205</b> &middot; Pettis (MODOT) &middot; ~467 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23290?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_c7ded7c7fc3644bd0c8b08b2e964399e.setContent(html_35b31ffa12687efaca13826cc1e111b1);
             
         
 
-        marker_b6cfdf62b74cdcfa118152c013682251.bindPopup(popup_5c7f1a3f9886b09d5684fece433aa242)
+        marker_3f0fb38e8d78ede56bab1305ce3b7f81.bindPopup(popup_c7ded7c7fc3644bd0c8b08b2e964399e)
         ;
 
         
     
     
-            marker_b6cfdf62b74cdcfa118152c013682251.bindTooltip(
+            marker_3f0fb38e8d78ede56bab1305ce3b7f81.bindTooltip(
                 `<div>
-                     A01 JNW0047 &middot; Andrew ~581 mi
+                     C01 J3P3205 &middot; Pettis ~467 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1235,65 +593,17 @@
             );
         
     
-                marker_b6cfdf62b74cdcfa118152c013682251.setIcon(icon_1fe923119af8f286fb3db1746833bbfb);
+                marker_3f0fb38e8d78ede56bab1305ce3b7f81.setIcon(icon_694d112a73cfc3f75343ddcef6857bd6);
             
     
-            var marker_84a5bf5cb4d1e1fd49ce44aedb446ee0 = L.marker(
-                [38.448387543859646, -92.50035982456141],
+            var marker_25df8b3453b0df3b11867e3dd804eeb5 = L.marker(
+                [39.13584, -93.20416],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_e2b7aa9f18d9fab1a4e6fe7138f8795e = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "green",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_c3661d87ab9f7e36f762db4aedca60fd = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_8b5954198b082aeca79030fc1be7b7f7 = $(`<div id="html_8b5954198b082aeca79030fc1be7b7f7" style="width: 100.0%; height: 100.0%;"><b>Bridge deck replacement over Bee Creek in Faucett, the total length of improvement being 0.058 miles.</b><br><b>A02 JNW0048</b> &middot; Dd Buchanan (MODOT) &middot; ~434 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23104?type=plan' target='_blank'>Proposal &rsaquo;</a><br><i>county not matched &mdash; pinned at state center</i></div>`)[0];
-                popup_c3661d87ab9f7e36f762db4aedca60fd.setContent(html_8b5954198b082aeca79030fc1be7b7f7);
-            
-        
-
-        marker_84a5bf5cb4d1e1fd49ce44aedb446ee0.bindPopup(popup_c3661d87ab9f7e36f762db4aedca60fd)
-        ;
-
-        
-    
-    
-            marker_84a5bf5cb4d1e1fd49ce44aedb446ee0.bindTooltip(
-                `<div>
-                     A02 JNW0048 &middot; Dd Buchanan ~434 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_84a5bf5cb4d1e1fd49ce44aedb446ee0.setIcon(icon_e2b7aa9f18d9fab1a4e6fe7138f8795e);
-            
-    
-            var marker_929b6f6e5b25110716d393599828206d = L.marker(
-                [40.13686, -92.14683],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_9c63a72044a8923ea8899dcbfd4f496d = L.AwesomeMarkers.icon(
+            var icon_6e7ba368f9729f0c2951fbe5512dbf51 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1304,26 +614,26 @@
             );
         
     
-        var popup_5dcd7ccf65c0613865368297696e8bf8 = L.popup({
+        var popup_5388d78687723574dda3c90c60ea032a = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_5b3c2aac62ab03952593e7b4ad2d8c73 = $(`<div id="html_5b3c2aac62ab03952593e7b4ad2d8c73" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Middle Fabius River 0.5 mile east of Route V near Colony, the total length of improvement being 0.245 mile</b><br><b>B04 JNE0156</b> &middot; Knox (MODOT) &middot; ~541 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23250?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_5dcd7ccf65c0613865368297696e8bf8.setContent(html_5b3c2aac62ab03952593e7b4ad2d8c73);
+                var html_4f416f6568b49a299a1922a5636b204e = $(`<div id="html_4f416f6568b49a299a1922a5636b204e" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over the Salt Fork River, the total length of improvement being 0.11 miles.</b><br><b>C02 JKR0106</b> &middot; Saline (MODOT) &middot; ~491 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23346?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_5388d78687723574dda3c90c60ea032a.setContent(html_4f416f6568b49a299a1922a5636b204e);
             
         
 
-        marker_929b6f6e5b25110716d393599828206d.bindPopup(popup_5dcd7ccf65c0613865368297696e8bf8)
+        marker_25df8b3453b0df3b11867e3dd804eeb5.bindPopup(popup_5388d78687723574dda3c90c60ea032a)
         ;
 
         
     
     
-            marker_929b6f6e5b25110716d393599828206d.bindTooltip(
+            marker_25df8b3453b0df3b11867e3dd804eeb5.bindTooltip(
                 `<div>
-                     B04 JNE0156 &middot; Knox ~541 mi
+                     C02 JKR0106 &middot; Saline ~491 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1331,113 +641,17 @@
             );
         
     
-                marker_929b6f6e5b25110716d393599828206d.setIcon(icon_9c63a72044a8923ea8899dcbfd4f496d);
+                marker_25df8b3453b0df3b11867e3dd804eeb5.setIcon(icon_6e7ba368f9729f0c2951fbe5512dbf51);
             
     
-            var marker_9c88936e9f41eb9a1f1e54dc400a3c01 = L.marker(
-                [37.60307, -91.48972],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_19429750e07c6dfc880e521285bc5b94 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "green",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_ada3404ecebadfea3228e881c4ec1e25 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_1e95cb90acb7ff0d9cc34c2232545b8c = $(`<div id="html_1e95cb90acb7ff0d9cc34c2232545b8c" style="width: 100.0%; height: 100.0%;"><b>Bridge rehabilitation over Spring Creek near Salem, the total length of improvement being 0.112 miles.</b><br><b>D01 JCD0035</b> &middot; Dent (MODOT) &middot; ~363 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23109?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_ada3404ecebadfea3228e881c4ec1e25.setContent(html_1e95cb90acb7ff0d9cc34c2232545b8c);
-            
-        
-
-        marker_9c88936e9f41eb9a1f1e54dc400a3c01.bindPopup(popup_ada3404ecebadfea3228e881c4ec1e25)
-        ;
-
-        
-    
-    
-            marker_9c88936e9f41eb9a1f1e54dc400a3c01.bindTooltip(
-                `<div>
-                     D01 JCD0035 &middot; Dent ~363 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_9c88936e9f41eb9a1f1e54dc400a3c01.setIcon(icon_19429750e07c6dfc880e521285bc5b94);
-            
-    
-            var marker_026c8c737c52c81ba9fc42df34e0c4a6 = L.marker(
+            var marker_29095e80939f5456f4245c3ac7416904 = L.marker(
                 [38.46425, -91.8595],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_5e2d82fbc3dcc58a289663b4b99679d5 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "green",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_e2b20ea00a115ec848725d62fc10bcc4 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_2bb449b2061663b6a2b1a930a40c0d46 = $(`<div id="html_2bb449b2061663b6a2b1a930a40c0d46" style="width: 100.0%; height: 100.0%;"><b>Bridge deck replacement over Loose Creek near Argyle, the total length of improvement being 0.0534 miles.</b><br><b>D03 JCD0071</b> &middot; Osage (MODOT) &middot; ~425 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23082?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_e2b20ea00a115ec848725d62fc10bcc4.setContent(html_2bb449b2061663b6a2b1a930a40c0d46);
-            
-        
-
-        marker_026c8c737c52c81ba9fc42df34e0c4a6.bindPopup(popup_e2b20ea00a115ec848725d62fc10bcc4)
-        ;
-
-        
-    
-    
-            marker_026c8c737c52c81ba9fc42df34e0c4a6.bindTooltip(
-                `<div>
-                     D03 JCD0071 &middot; Osage ~425 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_026c8c737c52c81ba9fc42df34e0c4a6.setIcon(icon_5e2d82fbc3dcc58a289663b4b99679d5);
-            
-    
-            var marker_88957157597842438db5e9e45b3e3398 = L.marker(
-                [39.14337, -92.69593],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_23af37b462a5955e4d55a13aaee4dc7a = L.AwesomeMarkers.icon(
+            var icon_f0b7e232cf53bdf6ab1a641987196e80 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1448,26 +662,26 @@
             );
         
     
-        var popup_0a215bedbf519e0ba16d2484de428683 = L.popup({
+        var popup_65152442767cfec0e710f5b5a6111c97 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_d6fb0c4d5866884fb10960638d042d81 = $(`<div id="html_d6fb0c4d5866884fb10960638d042d81" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Salt Creek near Fayette, the total length of improvement being 0.095 miles.  (+1 more structure job in thi</b><br><b>D04 JCD0137</b> &middot; Howard (MODOT) &middot; ~483 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23087?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_0a215bedbf519e0ba16d2484de428683.setContent(html_d6fb0c4d5866884fb10960638d042d81);
+                var html_dfa9349933730e845cd71438f102370d = $(`<div id="html_dfa9349933730e845cd71438f102370d" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement 5 miles north of Linn, over Indian Creek, the total length of improvement being 0.133 miles.</b><br><b>D01 JCD0105</b> &middot; Osage (MODOT) &middot; ~425 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23311?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_65152442767cfec0e710f5b5a6111c97.setContent(html_dfa9349933730e845cd71438f102370d);
             
         
 
-        marker_88957157597842438db5e9e45b3e3398.bindPopup(popup_0a215bedbf519e0ba16d2484de428683)
+        marker_29095e80939f5456f4245c3ac7416904.bindPopup(popup_65152442767cfec0e710f5b5a6111c97)
         ;
 
         
     
     
-            marker_88957157597842438db5e9e45b3e3398.bindTooltip(
+            marker_29095e80939f5456f4245c3ac7416904.bindTooltip(
                 `<div>
-                     D04 JCD0137 &middot; Howard ~483 mi
+                     D01 JCD0105 &middot; Osage ~425 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1475,65 +689,17 @@
             );
         
     
-                marker_88957157597842438db5e9e45b3e3398.setIcon(icon_23af37b462a5955e4d55a13aaee4dc7a);
+                marker_29095e80939f5456f4245c3ac7416904.setIcon(icon_f0b7e232cf53bdf6ab1a641987196e80);
             
     
-            var marker_8e4818412d88b16f772fcb5d4c006f15 = L.marker(
-                [37.55145433125031, -91.44243551269685],
+            var marker_f103dc95f31356cd61948d0d0ba05f86 = L.marker(
+                [38.21668, -92.42988],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_93b8b570ca007a5acf2c6137a86d1bf5 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_dc9a2584087ebb73c61e2b47d2eb1d8b = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_2b5d4feb282bac9341399ca50cd0bd9e = $(`<div id="html_2b5d4feb282bac9341399ca50cd0bd9e" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Huzzah Creek in Boss, the total length of improvement being 0.248 miles.</b><br><b>D06 JCD0235</b> &middot; Dent (MODOT) &middot; ~363 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23164?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_dc9a2584087ebb73c61e2b47d2eb1d8b.setContent(html_2b5d4feb282bac9341399ca50cd0bd9e);
-            
-        
-
-        marker_8e4818412d88b16f772fcb5d4c006f15.bindPopup(popup_dc9a2584087ebb73c61e2b47d2eb1d8b)
-        ;
-
-        
-    
-    
-            marker_8e4818412d88b16f772fcb5d4c006f15.bindTooltip(
-                `<div>
-                     D06 JCD0235 &middot; Dent ~363 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_8e4818412d88b16f772fcb5d4c006f15.setIcon(icon_93b8b570ca007a5acf2c6137a86d1bf5);
-            
-    
-            var marker_16cd9fed5c8b676fc5aa557712eacd7a = L.marker(
-                [38.50323, -92.28003],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_87a319929ac4d51e8893f0437b71ad9f = L.AwesomeMarkers.icon(
+            var icon_12cd5ca1bf3990d8534abb0c6e5672ff = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1544,26 +710,26 @@
             );
         
     
-        var popup_408444b7d5f97a6eb8882d058d65f8e4 = L.popup({
+        var popup_2e666fea6599cf46aae30213ac74ef08 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_ea6ac9e5764862bf1f67e0e12768bded = $(`<div id="html_ea6ac9e5764862bf1f67e0e12768bded" style="width: 100.0%; height: 100.0%;"><b>Bridge rehabilitation over the Osage River south of Wardsville, the total length of improvement being 0.212 miles.</b><br><b>D07 JCD0258</b> &middot; Cole (MODOT) &middot; ~434 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23114?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_408444b7d5f97a6eb8882d058d65f8e4.setContent(html_ea6ac9e5764862bf1f67e0e12768bded);
+                var html_e3d63cd236cb3fe688735d9502dbc935 = $(`<div id="html_e3d63cd236cb3fe688735d9502dbc935" style="width: 100.0%; height: 100.0%;"><b>Bridge rehabilitation over South Moreau Creek west of Eldon, the total length of improvement being 0.044 miles.</b><br><b>D02 JCD0233</b> &middot; Miller (MODOT) &middot; ~417 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23331?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_2e666fea6599cf46aae30213ac74ef08.setContent(html_e3d63cd236cb3fe688735d9502dbc935);
             
         
 
-        marker_16cd9fed5c8b676fc5aa557712eacd7a.bindPopup(popup_408444b7d5f97a6eb8882d058d65f8e4)
+        marker_f103dc95f31356cd61948d0d0ba05f86.bindPopup(popup_2e666fea6599cf46aae30213ac74ef08)
         ;
 
         
     
     
-            marker_16cd9fed5c8b676fc5aa557712eacd7a.bindTooltip(
+            marker_f103dc95f31356cd61948d0d0ba05f86.bindTooltip(
                 `<div>
-                     D07 JCD0258 &middot; Cole ~434 mi
+                     D02 JCD0233 &middot; Miller ~417 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1571,67 +737,19 @@
             );
         
     
-                marker_16cd9fed5c8b676fc5aa557712eacd7a.setIcon(icon_87a319929ac4d51e8893f0437b71ad9f);
+                marker_f103dc95f31356cd61948d0d0ba05f86.setIcon(icon_12cd5ca1bf3990d8534abb0c6e5672ff);
             
     
-            var marker_b749810399e8c90b3a5f994db358f583 = L.marker(
-                [38.98986, -92.3102],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_366968c4c9191ee3ff0a39ac50e6c7fe = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "green",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_67407c73db960510f51ac553ebc0437a = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_d0d14543798ff0c47d01a26a53ac88c1 = $(`<div id="html_d0d14543798ff0c47d01a26a53ac88c1" style="width: 100.0%; height: 100.0%;"><b>Bridge deck replacement over Hinkson Creek in Columbia, the total length of improvement being 0.516 miles.</b><br><b>D08 JCD0333</b> &middot; Boone (MODOT) &middot; ~467 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23046?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_67407c73db960510f51ac553ebc0437a.setContent(html_d0d14543798ff0c47d01a26a53ac88c1);
-            
-        
-
-        marker_b749810399e8c90b3a5f994db358f583.bindPopup(popup_67407c73db960510f51ac553ebc0437a)
-        ;
-
-        
-    
-    
-            marker_b749810399e8c90b3a5f994db358f583.bindTooltip(
-                `<div>
-                     D08 JCD0333 &middot; Boone ~467 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_b749810399e8c90b3a5f994db358f583.setIcon(icon_366968c4c9191ee3ff0a39ac50e6c7fe);
-            
-    
-            var marker_bd1dfb547a1a50ad979f1bc57c724821 = L.marker(
+            var marker_81b50fed7c45504903caf5f71563e158 = L.marker(
                 [38.64069, -90.44607],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_023639872213f0dc9d04bfc7bb49096e = L.AwesomeMarkers.icon(
+            var icon_efe68c615fc6d3df7a0a26fd95d7c031 = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "green",
+  "markerColor": "blue",
   "iconColor": "white",
   "icon": "info-sign",
   "prefix": "glyphicon",
@@ -1640,26 +758,26 @@
             );
         
     
-        var popup_618244bfdb6fa2634b89e5a6ca35a1b0 = L.popup({
+        var popup_e36ec0857635e2442b71084ff9fcce38 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e81f450a2f67bd4007e93f50811e7bcc = $(`<div id="html_e81f450a2f67bd4007e93f50811e7bcc" style="width: 100.0%; height: 100.0%;"><b>3 Bridge deck rehabilitations and 1 culvert rehabilitation from I-270 to south of Woodson Road, the total length of improvement be</b><br><b>F01 J6I3572</b> &middot; St Louis (MODOT) &middot; ~427 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23119?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_618244bfdb6fa2634b89e5a6ca35a1b0.setContent(html_e81f450a2f67bd4007e93f50811e7bcc);
+                var html_d8fd1bcc562fc29ce29b5fee7b5bfc08 = $(`<div id="html_d8fd1bcc562fc29ce29b5fee7b5bfc08" style="width: 100.0%; height: 100.0%;"><b>2 Bridge replacements 2 bridge deck replacements and 9 bridge rehabilitations from I-64 to North of Ladue, the total length of imp</b><br><b>F01 J6I3567</b> &middot; St Louis (MODOT) &middot; ~427 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23351?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_e36ec0857635e2442b71084ff9fcce38.setContent(html_d8fd1bcc562fc29ce29b5fee7b5bfc08);
             
         
 
-        marker_bd1dfb547a1a50ad979f1bc57c724821.bindPopup(popup_618244bfdb6fa2634b89e5a6ca35a1b0)
+        marker_81b50fed7c45504903caf5f71563e158.bindPopup(popup_e36ec0857635e2442b71084ff9fcce38)
         ;
 
         
     
     
-            marker_bd1dfb547a1a50ad979f1bc57c724821.bindTooltip(
+            marker_81b50fed7c45504903caf5f71563e158.bindTooltip(
                 `<div>
-                     F01 J6I3572 &middot; St Louis ~427 mi
+                     F01 J6I3567 &middot; St Louis ~427 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1667,65 +785,17 @@
             );
         
     
-                marker_bd1dfb547a1a50ad979f1bc57c724821.setIcon(icon_023639872213f0dc9d04bfc7bb49096e);
+                marker_81b50fed7c45504903caf5f71563e158.setIcon(icon_efe68c615fc6d3df7a0a26fd95d7c031);
             
     
-            var marker_038fb6e8d48185a8c908e2e561c87717 = L.marker(
+            var marker_f6d683e1a49ecd865d0fe3e2825ec2f8 = L.marker(
                 [38.413, -91.07283],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_04706eb8f59190d39bfa1076a49e24d5 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_71da80fed17610b4c7f02034267fc605 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_46938217465043ebdca72b1849c587ff = $(`<div id="html_46938217465043ebdca72b1849c587ff" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Dubois Creek in Washington, the total length of improvement being 0.076 miles.</b><br><b>F02 J6S3627</b> &middot; Franklin (MODOT) &middot; ~414 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23125?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_71da80fed17610b4c7f02034267fc605.setContent(html_46938217465043ebdca72b1849c587ff);
-            
-        
-
-        marker_038fb6e8d48185a8c908e2e561c87717.bindPopup(popup_71da80fed17610b4c7f02034267fc605)
-        ;
-
-        
-    
-    
-            marker_038fb6e8d48185a8c908e2e561c87717.bindTooltip(
-                `<div>
-                     F02 J6S3627 &middot; Franklin ~414 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_038fb6e8d48185a8c908e2e561c87717.setIcon(icon_04706eb8f59190d39bfa1076a49e24d5);
-            
-    
-            var marker_95996473f84254d093c4ff26e153aaf5 = L.marker(
-                [38.38649, -93.79263],
-                {
-}
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
-        
-    
-            var icon_d6da08c1b84fdcdb928ee8d255f23313 = L.AwesomeMarkers.icon(
+            var icon_d87355b0362616fdab658d3284189337 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1736,26 +806,26 @@
             );
         
     
-        var popup_a4e26563af33582945d31253ca76f0d1 = L.popup({
+        var popup_68b5def652855e55848ffd2e413cdd53 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_5fbf39345a441ba908fc5d3226e6b13e = $(`<div id="html_5fbf39345a441ba908fc5d3226e6b13e" style="width: 100.0%; height: 100.0%;"><b>8 Bridge rehabilitations on Route C and Route 7 in Henry County and Route 13 in St. Clair County, the total length of improvement </b><br><b>G03 JSR0053B</b> &middot; Henry, St Clair (MODOT) &middot; ~457 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23064?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_a4e26563af33582945d31253ca76f0d1.setContent(html_5fbf39345a441ba908fc5d3226e6b13e);
+                var html_c73ac6569b2452f6fe4408d9a2337231 = $(`<div id="html_c73ac6569b2452f6fe4408d9a2337231" style="width: 100.0%; height: 100.0%;"><b>19 Bridge deck sealing at various locations in the St. Louis District, the total length of improvement being 1.69 miles.</b><br><b>F02 JSL0209</b> &middot; Franklin, St Charles, St Louis (MODOT) &middot; ~414 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23338?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_68b5def652855e55848ffd2e413cdd53.setContent(html_c73ac6569b2452f6fe4408d9a2337231);
             
         
 
-        marker_95996473f84254d093c4ff26e153aaf5.bindPopup(popup_a4e26563af33582945d31253ca76f0d1)
+        marker_f6d683e1a49ecd865d0fe3e2825ec2f8.bindPopup(popup_68b5def652855e55848ffd2e413cdd53)
         ;
 
         
     
     
-            marker_95996473f84254d093c4ff26e153aaf5.bindTooltip(
+            marker_f6d683e1a49ecd865d0fe3e2825ec2f8.bindTooltip(
                 `<div>
-                     G03 JSR0053B &middot; Henry, St Clair ~457 mi
+                     F02 JSL0209 &middot; Franklin, St Charles, St Louis ~414 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1763,17 +833,17 @@
             );
         
     
-                marker_95996473f84254d093c4ff26e153aaf5.setIcon(icon_d6da08c1b84fdcdb928ee8d255f23313);
+                marker_f6d683e1a49ecd865d0fe3e2825ec2f8.setIcon(icon_d87355b0362616fdab658d3284189337);
             
     
-            var marker_83e5aa02e9bfd640a48babfc84238ea9 = L.marker(
-                [36.85156, -89.94748],
+            var marker_7f5d402628d1d690c5522fccda65ecac = L.marker(
+                [37.73365, -93.85001],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_40f7872196bbd8035d194420bdc424ec = L.AwesomeMarkers.icon(
+            var icon_f971bec65dc6672c2362e4521a9736e0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1784,26 +854,26 @@
             );
         
     
-        var popup_8e3064e2950182753892948879de5b4a = L.popup({
+        var popup_e59e3850236f29636ed6dfb2c33d4b42 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_47a5c823953dbea4e9f8fa4adbcf2a22 = $(`<div id="html_47a5c823953dbea4e9f8fa4adbcf2a22" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Dexter Creek in Dexter, the total length of improvement being 0.2 miles.  (+1 more structure job in this c</b><br><b>H01 J9S3726</b> &middot; Stoddard (MODOT) &middot; ~303 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23070?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_8e3064e2950182753892948879de5b4a.setContent(html_47a5c823953dbea4e9f8fa4adbcf2a22);
+                var html_06a82d9fa6b3f696d04301dbc016b91f = $(`<div id="html_06a82d9fa6b3f696d04301dbc016b91f" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Cedar Creek, the total length of improvement being 0.123 miles.  (+1 more structure job in this call)</b><br><b>G01 J7P3485B</b> &middot; Cedar (MODOT) &middot; ~420 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23365?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_e59e3850236f29636ed6dfb2c33d4b42.setContent(html_06a82d9fa6b3f696d04301dbc016b91f);
             
         
 
-        marker_83e5aa02e9bfd640a48babfc84238ea9.bindPopup(popup_8e3064e2950182753892948879de5b4a)
+        marker_7f5d402628d1d690c5522fccda65ecac.bindPopup(popup_e59e3850236f29636ed6dfb2c33d4b42)
         ;
 
         
     
     
-            marker_83e5aa02e9bfd640a48babfc84238ea9.bindTooltip(
+            marker_7f5d402628d1d690c5522fccda65ecac.bindTooltip(
                 `<div>
-                     H01 J9S3726 &middot; Stoddard ~303 mi
+                     G01 J7P3485B &middot; Cedar ~420 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1811,19 +881,19 @@
             );
         
     
-                marker_83e5aa02e9bfd640a48babfc84238ea9.setIcon(icon_40f7872196bbd8035d194420bdc424ec);
+                marker_7f5d402628d1d690c5522fccda65ecac.setIcon(icon_f971bec65dc6672c2362e4521a9736e0);
             
     
-            var marker_b1bf16c8922c047719facb55b71273e4 = L.marker(
-                [37.38414, -89.68566],
+            var marker_fb05ec304f8880f77ba7f949cb901698 = L.marker(
+                [37.5008, -94.34409],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_33b6b600a6269af8e5a60c8cbf518e7d = L.AwesomeMarkers.icon(
+            var icon_1c27133ac5ddcfb168470e8d7ae862ce = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "orange",
+  "markerColor": "blue",
   "iconColor": "white",
   "icon": "info-sign",
   "prefix": "glyphicon",
@@ -1832,26 +902,26 @@
             );
         
     
-        var popup_0f99b959e4f86293681f5974ce1fa4b4 = L.popup({
+        var popup_1c9d25a8b20af1f67bd64dd564bc77c3 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_035e7a431196effe5a45097f6df8d517 = $(`<div id="html_035e7a431196effe5a45097f6df8d517" style="width: 100.0%; height: 100.0%;"><b>Grading, pavement and bridge replacement over Cane Creek, the total length of improvement being 0.133 miles.</b><br><b>H02 J9S3773</b> &middot; Cape Girardeau (MODOT) &middot; ~340 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23257?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_0f99b959e4f86293681f5974ce1fa4b4.setContent(html_035e7a431196effe5a45097f6df8d517);
+                var html_e0b54867e23a0e4f495d3c750968044e = $(`<div id="html_e0b54867e23a0e4f495d3c750968044e" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over North Fork Spring River near Golden City, the total length of improvement being 0.188 miles.</b><br><b>G05 JSR0002</b> &middot; Barton (MODOT) &middot; ~421 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23376?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_1c9d25a8b20af1f67bd64dd564bc77c3.setContent(html_e0b54867e23a0e4f495d3c750968044e);
             
         
 
-        marker_b1bf16c8922c047719facb55b71273e4.bindPopup(popup_0f99b959e4f86293681f5974ce1fa4b4)
+        marker_fb05ec304f8880f77ba7f949cb901698.bindPopup(popup_1c9d25a8b20af1f67bd64dd564bc77c3)
         ;
 
         
     
     
-            marker_b1bf16c8922c047719facb55b71273e4.bindTooltip(
+            marker_fb05ec304f8880f77ba7f949cb901698.bindTooltip(
                 `<div>
-                     H02 J9S3773 &middot; Cape Girardeau ~340 mi
+                     G05 JSR0002 &middot; Barton ~421 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1859,17 +929,17 @@
             );
         
     
-                marker_b1bf16c8922c047719facb55b71273e4.setIcon(icon_33b6b600a6269af8e5a60c8cbf518e7d);
+                marker_fb05ec304f8880f77ba7f949cb901698.setIcon(icon_1c27133ac5ddcfb168470e8d7ae862ce);
             
     
-            var marker_e6bbe37685b137977912aac1e95bcdc1 = L.marker(
-                [37.11107, -90.45393],
+            var marker_685014fd7939929cf32c7188eb3c5c74 = L.marker(
+                [36.90837, -94.33503],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_e81af626a4b30f65b36babb6c31b4881 = L.AwesomeMarkers.icon(
+            var icon_a7634a3c3bd693868f8813e29692f6b6 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1880,26 +950,26 @@
             );
         
     
-        var popup_1fba79a86ccc5e8450a07dbe0c320ff3 = L.popup({
+        var popup_a0e11b48ecdae43f15abae99e49d5add = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_da85272860ed2283308a87572becbeaa = $(`<div id="html_da85272860ed2283308a87572becbeaa" style="width: 100.0%; height: 100.0%;"><b>Bridge deck replacement over Otter Creek near Williamsville, the total length of improvement being 0.118 miles.  (+1 more structur</b><br><b>H03 J9S3815</b> &middot; Wayne (MODOT) &middot; ~321 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23097?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_1fba79a86ccc5e8450a07dbe0c320ff3.setContent(html_da85272860ed2283308a87572becbeaa);
+                var html_f83c07f8ba67453615a3e8e6ca2bfa9f = $(`<div id="html_f83c07f8ba67453615a3e8e6ca2bfa9f" style="width: 100.0%; height: 100.0%;"><b>Pavement rebuild, widening and bridge rehabilitation from Route 43 (Main Street) to Loop 49 (Rangeline Road) in Joplin, the total </b><br><b>G09 JST0089B</b> &middot; Newton (MODOT) &middot; ~388 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23463?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_a0e11b48ecdae43f15abae99e49d5add.setContent(html_f83c07f8ba67453615a3e8e6ca2bfa9f);
             
         
 
-        marker_e6bbe37685b137977912aac1e95bcdc1.bindPopup(popup_1fba79a86ccc5e8450a07dbe0c320ff3)
+        marker_685014fd7939929cf32c7188eb3c5c74.bindPopup(popup_a0e11b48ecdae43f15abae99e49d5add)
         ;
 
         
     
     
-            marker_e6bbe37685b137977912aac1e95bcdc1.bindTooltip(
+            marker_685014fd7939929cf32c7188eb3c5c74.bindTooltip(
                 `<div>
-                     H03 J9S3815 &middot; Wayne ~321 mi
+                     G09 JST0089B &middot; Newton ~388 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1907,19 +977,19 @@
             );
         
     
-                marker_e6bbe37685b137977912aac1e95bcdc1.setIcon(icon_e81af626a4b30f65b36babb6c31b4881);
+                marker_685014fd7939929cf32c7188eb3c5c74.setIcon(icon_a7634a3c3bd693868f8813e29692f6b6);
             
     
-            var marker_82a65fa554f1212a22f614eab057fc0a = L.marker(
-                [37.81071, -90.47387],
+            var marker_5a898650a981402b7aba52102d7ebd44 = L.marker(
+                [37.2582, -93.34064],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_76cffdf3a9106f99c07e3a1bbe8b0989 = L.AwesomeMarkers.icon(
+            var icon_7957ffde6d4a3a99c99369dce0ec0a53 = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "blue",
+  "markerColor": "green",
   "iconColor": "white",
   "icon": "info-sign",
   "prefix": "glyphicon",
@@ -1928,26 +998,26 @@
             );
         
     
-        var popup_772668cc02bd7364c7af7c48da213c3b = L.popup({
+        var popup_a3b4f8fe989ad7300345517f0d24965d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_278f7262cdcf5ed5dafb2df6a0ae2cab = $(`<div id="html_278f7262cdcf5ed5dafb2df6a0ae2cab" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Brewers Creek near Lake Hanna, the total length of improvement being 0.131 miles.</b><br><b>H04 J9S3853</b> &middot; St Francois (MODOT) &middot; ~369 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23137?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_772668cc02bd7364c7af7c48da213c3b.setContent(html_278f7262cdcf5ed5dafb2df6a0ae2cab);
+                var html_58a09337c1a7c73ce30ad323eaa37a7f = $(`<div id="html_58a09337c1a7c73ce30ad323eaa37a7f" style="width: 100.0%; height: 100.0%;"><b>Bridge rehabilitation over I-44 in Springfield, the total length of improvement being 0.301 miles.</b><br><b>G13 JSU0297</b> &middot; Greene (MODOT) &middot; ~377 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23320?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_a3b4f8fe989ad7300345517f0d24965d.setContent(html_58a09337c1a7c73ce30ad323eaa37a7f);
             
         
 
-        marker_82a65fa554f1212a22f614eab057fc0a.bindPopup(popup_772668cc02bd7364c7af7c48da213c3b)
+        marker_5a898650a981402b7aba52102d7ebd44.bindPopup(popup_a3b4f8fe989ad7300345517f0d24965d)
         ;
 
         
     
     
-            marker_82a65fa554f1212a22f614eab057fc0a.bindTooltip(
+            marker_5a898650a981402b7aba52102d7ebd44.bindTooltip(
                 `<div>
-                     H04 J9S3853 &middot; St Francois ~369 mi
+                     G13 JSU0297 &middot; Greene ~377 mi
                  </div>`,
                 {
   "sticky": true,
@@ -1955,19 +1025,19 @@
             );
         
     
-                marker_82a65fa554f1212a22f614eab057fc0a.setIcon(icon_76cffdf3a9106f99c07e3a1bbe8b0989);
+                marker_5a898650a981402b7aba52102d7ebd44.setIcon(icon_7957ffde6d4a3a99c99369dce0ec0a53);
             
     
-            var marker_a444c4e54ed9b52f3f90c4c90468b747 = L.marker(
-                [37.47448, -90.34341],
+            var marker_e960169a91a8fb59a7a176a23fa6da44 = L.marker(
+                [38.448387543859646, -92.50035982456141],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_38c357f698c9bb571671dcf1c760d044 = L.AwesomeMarkers.icon(
+            var icon_44648017847f0fc3a74409a0d8950fcf = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "blue",
+  "markerColor": "green",
   "iconColor": "white",
   "icon": "info-sign",
   "prefix": "glyphicon",
@@ -1976,26 +1046,26 @@
             );
         
     
-        var popup_bb5db51b3622c31d28b1a22bc18c8273 = L.popup({
+        var popup_1a3f445732152c8f95018909e6a111b6 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_2233dff3a0fde5102167e4eec47a43aa = $(`<div id="html_2233dff3a0fde5102167e4eec47a43aa" style="width: 100.0%; height: 100.0%;"><b>Bridge Replacement over Shetley Creek northeast of Buckhorn, the total length of improvement being 0.17 miles.  (+1 more structure</b><br><b>H05 JSE0036</b> &middot; Madison (MODOT) &middot; ~346 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23144?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_bb5db51b3622c31d28b1a22bc18c8273.setContent(html_2233dff3a0fde5102167e4eec47a43aa);
+                var html_544c82c9ba180a021b473f2b3ec12498 = $(`<div id="html_544c82c9ba180a021b473f2b3ec12498" style="width: 100.0%; height: 100.0%;"><b>Job Order Contract for bridge repairs at various locations in the rural Southwest district, the total length of improvement being </b><br><b>G17 JSR0530</b> &middot; Various (MODOT) &middot; ~434 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23479?type=plan' target='_blank'>Proposal &rsaquo;</a><br><i>county not matched &mdash; pinned at state center</i></div>`)[0];
+                popup_1a3f445732152c8f95018909e6a111b6.setContent(html_544c82c9ba180a021b473f2b3ec12498);
             
         
 
-        marker_a444c4e54ed9b52f3f90c4c90468b747.bindPopup(popup_bb5db51b3622c31d28b1a22bc18c8273)
+        marker_e960169a91a8fb59a7a176a23fa6da44.bindPopup(popup_1a3f445732152c8f95018909e6a111b6)
         ;
 
         
     
     
-            marker_a444c4e54ed9b52f3f90c4c90468b747.bindTooltip(
+            marker_e960169a91a8fb59a7a176a23fa6da44.bindTooltip(
                 `<div>
-                     H05 JSE0036 &middot; Madison ~346 mi
+                     G17 JSR0530 &middot; Various ~434 mi
                  </div>`,
                 {
   "sticky": true,
@@ -2003,19 +1073,19 @@
             );
         
     
-                marker_a444c4e54ed9b52f3f90c4c90468b747.setIcon(icon_38c357f698c9bb571671dcf1c760d044);
+                marker_e960169a91a8fb59a7a176a23fa6da44.setIcon(icon_44648017847f0fc3a74409a0d8950fcf);
             
     
-            var marker_240d729e5d8ec8bcc1ee6eff885ae0ba = L.marker(
-                [38.396771875109955, -92.45307533725826],
+            var marker_29f4d2b8ecbffc316427650f9e9fde88 = L.marker(
+                [36.96974, -93.18761],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_747c6ea4431cbe511cdf4c2e5f118e2a = L.AwesomeMarkers.icon(
+            var icon_630ca53684415e32d177e06faca6fff8 = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "blue",
+  "markerColor": "green",
   "iconColor": "white",
   "icon": "info-sign",
   "prefix": "glyphicon",
@@ -2024,26 +1094,26 @@
             );
         
     
-        var popup_5827e41d16b1611d6444f09dc4231be9 = L.popup({
+        var popup_01abd08dd9b1b5ad80d1eee7f2779c54 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_fa99d1e4c52c13adde15053d118f07f2 = $(`<div id="html_fa99d1e4c52c13adde15053d118f07f2" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Drainage Ditch No. 52 north of Portageville, the total length of improvement being 0.125 miles.</b><br><b>H06 JSE0107</b> &middot; Zz New Madrid (MODOT) &middot; ~434 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23152?type=plan' target='_blank'>Proposal &rsaquo;</a><br><i>county not matched &mdash; pinned at state center</i></div>`)[0];
-                popup_5827e41d16b1611d6444f09dc4231be9.setContent(html_fa99d1e4c52c13adde15053d118f07f2);
+                var html_3e37497c84dcbe818f1ad7eb2bcdab9a = $(`<div id="html_3e37497c84dcbe818f1ad7eb2bcdab9a" style="width: 100.0%; height: 100.0%;"><b>Job Order Contract for bridge repairs at various locations in the Urban Southwest District, the total length of improvement being </b><br><b>G18 JSU0450</b> &middot; Christian, Greene (MODOT) &middot; ~356 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23482?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_01abd08dd9b1b5ad80d1eee7f2779c54.setContent(html_3e37497c84dcbe818f1ad7eb2bcdab9a);
             
         
 
-        marker_240d729e5d8ec8bcc1ee6eff885ae0ba.bindPopup(popup_5827e41d16b1611d6444f09dc4231be9)
+        marker_29f4d2b8ecbffc316427650f9e9fde88.bindPopup(popup_01abd08dd9b1b5ad80d1eee7f2779c54)
         ;
 
         
     
     
-            marker_240d729e5d8ec8bcc1ee6eff885ae0ba.bindTooltip(
+            marker_29f4d2b8ecbffc316427650f9e9fde88.bindTooltip(
                 `<div>
-                     H06 JSE0107 &middot; Zz New Madrid ~434 mi
+                     G18 JSU0450 &middot; Christian, Greene ~356 mi
                  </div>`,
                 {
   "sticky": true,
@@ -2051,74 +1121,17 @@
             );
         
     
-                marker_240d729e5d8ec8bcc1ee6eff885ae0ba.setIcon(icon_747c6ea4431cbe511cdf4c2e5f118e2a);
+                marker_29f4d2b8ecbffc316427650f9e9fde88.setIcon(icon_630ca53684415e32d177e06faca6fff8);
             
     
-            var marker_2e4aec445674d273581840055936dad1 = L.marker(
-                [38.45704161204591, -92.59897578221447],
+            var marker_d05bfce770391639de18941556108ab7 = L.marker(
+                [37.20658433125031, -93.29335551269683],
                 {
 }
-            ).addTo(feature_group_9a3e270f2c9d9c6237deaac536f27c23);
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
         
     
-            var icon_88d330be85ee1b7be790f8a9b7e2a59c = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "blue",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b3441116273cf2a69c3606bc6bfd4b98 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_e5fbbf9222db393343a86f3a591299d8 = $(`<div id="html_e5fbbf9222db393343a86f3a591299d8" style="width: 100.0%; height: 100.0%;"><b>Bridge replacement over Spring Creek near Rolla, the total length of improvement being 0.165 miles.</b><br><b>D02 JCD0036</b> &middot; Hh Phelps (MODOT) &middot; ~434 mi<br>Bids 2026-12-18<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23264?type=plan' target='_blank'>Proposal &rsaquo;</a><br><i>county not matched &mdash; pinned at state center</i></div>`)[0];
-                popup_b3441116273cf2a69c3606bc6bfd4b98.setContent(html_e5fbbf9222db393343a86f3a591299d8);
-            
-        
-
-        marker_2e4aec445674d273581840055936dad1.bindPopup(popup_b3441116273cf2a69c3606bc6bfd4b98)
-        ;
-
-        
-    
-    
-            marker_2e4aec445674d273581840055936dad1.bindTooltip(
-                `<div>
-                     D02 JCD0036 &middot; Hh Phelps ~434 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_2e4aec445674d273581840055936dad1.setIcon(icon_88d330be85ee1b7be790f8a9b7e2a59c);
-            
-    
-            feature_group_9a3e270f2c9d9c6237deaac536f27c23.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
-        
-    
-            var feature_group_572e2f2dad5755ed9ffc739778b39707 = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var marker_76da801d6e6969dc43d06b3b0465e28d = L.marker(
-                [33.47142, -88.43972],
-                {
-}
-            ).addTo(feature_group_572e2f2dad5755ed9ffc739778b39707);
-        
-    
-            var icon_89278c44a4298afd69c07f2cb17f78ad = L.AwesomeMarkers.icon(
+            var icon_d470d695bbf2eae36f7fe1364f6b7361 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "cadetblue",
   "iconColor": "white",
@@ -2129,24 +1142,129 @@
             );
         
     
-        var popup_a285a9ad862c79affb3e3b3f80c00f95 = L.popup({
+        var popup_ba61cc94820b0f6a4996619c0177e67f = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_043619dc7d5909cec0f8594684a86d1e = $(`<div id="html_043619dc7d5909cec0f8594684a86d1e" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED ALUMINIZED CULVERT</b><br><b>Lowndes County/112</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=112' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_a285a9ad862c79affb3e3b3f80c00f95.setContent(html_043619dc7d5909cec0f8594684a86d1e);
+                var html_8d2b83649f2247330ef7f9531f417d7c = $(`<div id="html_8d2b83649f2247330ef7f9531f417d7c" style="width: 100.0%; height: 100.0%;"><b>Culvert replacements at Turner Creek 0.50 miles south of Route D and at Kinser Branch 2.5 miles south of Route D, east of Springfi</b><br><b>G4A JSU0077</b> &middot; Greene (MODOT) &middot; ~377 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23400?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_ba61cc94820b0f6a4996619c0177e67f.setContent(html_8d2b83649f2247330ef7f9531f417d7c);
             
         
 
-        marker_76da801d6e6969dc43d06b3b0465e28d.bindPopup(popup_a285a9ad862c79affb3e3b3f80c00f95)
+        marker_d05bfce770391639de18941556108ab7.bindPopup(popup_ba61cc94820b0f6a4996619c0177e67f)
         ;
 
         
     
     
-            marker_76da801d6e6969dc43d06b3b0465e28d.bindTooltip(
+            marker_d05bfce770391639de18941556108ab7.bindTooltip(
+                `<div>
+                     G4A JSU0077 &middot; Greene ~377 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d05bfce770391639de18941556108ab7.setIcon(icon_d470d695bbf2eae36f7fe1364f6b7361);
+            
+    
+            var marker_20a22356a309148237ecd93fb4a0ae5c = L.marker(
+                [37.2808, -92.87608],
+                {
+}
+            ).addTo(feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc);
+        
+    
+            var icon_e5632c685cd7cdf566fb42d1ba7fcf54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9df74156fc642c6086944c7b284866c5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_82e500ddc36e606cd0b4fefeda28365d = $(`<div id="html_82e500ddc36e606cd0b4fefeda28365d" style="width: 100.0%; height: 100.0%;"><b>Resurface, culvert extensions, and slope improvements from Hazelwood Road to Route 60 and on Brentlinger Drive from beginning of t</b><br><b>G4B JSR0166</b> &middot; Webster (MODOT) &middot; ~367 mi<br>Bids 2027-01-15<br><a href='https://modotweb.modot.mo.gov/BidLettingPlansRoom/Letting/ViewStream/23413?type=plan' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_9df74156fc642c6086944c7b284866c5.setContent(html_82e500ddc36e606cd0b4fefeda28365d);
+            
+        
+
+        marker_20a22356a309148237ecd93fb4a0ae5c.bindPopup(popup_9df74156fc642c6086944c7b284866c5)
+        ;
+
+        
+    
+    
+            marker_20a22356a309148237ecd93fb4a0ae5c.bindTooltip(
+                `<div>
+                     G4B JSR0166 &middot; Webster ~367 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_20a22356a309148237ecd93fb4a0ae5c.setIcon(icon_e5632c685cd7cdf566fb42d1ba7fcf54);
+            
+    
+            feature_group_a60d5f1bdaae722abd3e7e77fd9eccdc.addTo(map_2dea47b364d66cafb04c7b886d25c904);
+        
+    
+            var feature_group_37c4badd522fc20cb7ed73e7c6da7bb7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_6c8fc786c2786d5f1d3e14414aa1a4b6 = L.marker(
+                [33.47142, -88.43972],
+                {
+}
+            ).addTo(feature_group_37c4badd522fc20cb7ed73e7c6da7bb7);
+        
+    
+            var icon_1b25abe925b8242919e14a08c9dd5f1e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc16765c28a06e65b33ce220f7f9a9c7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_75d289800ede5dca938d8734dd6a4b30 = $(`<div id="html_75d289800ede5dca938d8734dd6a4b30" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED ALUMINIZED CULVERT</b><br><b>Lowndes County/112</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=112' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_dc16765c28a06e65b33ce220f7f9a9c7.setContent(html_75d289800ede5dca938d8734dd6a4b30);
+            
+        
+
+        marker_6c8fc786c2786d5f1d3e14414aa1a4b6.bindPopup(popup_dc16765c28a06e65b33ce220f7f9a9c7)
+        ;
+
+        
+    
+    
+            marker_6c8fc786c2786d5f1d3e14414aa1a4b6.bindTooltip(
                 `<div>
                      Lowndes County/112 &middot; Lowndes ~121 mi
                  </div>`,
@@ -2156,17 +1274,17 @@
             );
         
     
-                marker_76da801d6e6969dc43d06b3b0465e28d.setIcon(icon_89278c44a4298afd69c07f2cb17f78ad);
+                marker_6c8fc786c2786d5f1d3e14414aa1a4b6.setIcon(icon_1b25abe925b8242919e14a08c9dd5f1e);
             
     
-            var marker_d3f1ebcaa6df7a8a1c7641a4280d3443 = L.marker(
+            var marker_3a23e5e94592565d255aa6f9462c024c = L.marker(
                 [33.41980433125031, -88.39243551269684],
                 {
 }
-            ).addTo(feature_group_572e2f2dad5755ed9ffc739778b39707);
+            ).addTo(feature_group_37c4badd522fc20cb7ed73e7c6da7bb7);
         
     
-            var icon_ac7f9ae6cbd0b1d728c131748cf5b60f = L.AwesomeMarkers.icon(
+            var icon_669361e2f7a912ae883034d302cb7c24 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "cadetblue",
   "iconColor": "white",
@@ -2177,24 +1295,24 @@
             );
         
     
-        var popup_d7f7656fa37c9dbc56194d7aa991836e = L.popup({
+        var popup_b1a92c7ca6c7fc243f3084f52012fb16 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_a87782f4e839b8c5f1c7c94990b55dfe = $(`<div id="html_a87782f4e839b8c5f1c7c94990b55dfe" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED POLYETHYLINE CULVERT</b><br><b>Lowndes County/114</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=114' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_d7f7656fa37c9dbc56194d7aa991836e.setContent(html_a87782f4e839b8c5f1c7c94990b55dfe);
+                var html_6fb4e6c9fba0bf00fb88ddc32e8f9a73 = $(`<div id="html_6fb4e6c9fba0bf00fb88ddc32e8f9a73" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED POLYETHYLINE CULVERT</b><br><b>Lowndes County/114</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=114' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_b1a92c7ca6c7fc243f3084f52012fb16.setContent(html_6fb4e6c9fba0bf00fb88ddc32e8f9a73);
             
         
 
-        marker_d3f1ebcaa6df7a8a1c7641a4280d3443.bindPopup(popup_d7f7656fa37c9dbc56194d7aa991836e)
+        marker_3a23e5e94592565d255aa6f9462c024c.bindPopup(popup_b1a92c7ca6c7fc243f3084f52012fb16)
         ;
 
         
     
     
-            marker_d3f1ebcaa6df7a8a1c7641a4280d3443.bindTooltip(
+            marker_3a23e5e94592565d255aa6f9462c024c.bindTooltip(
                 `<div>
                      Lowndes County/114 &middot; Lowndes ~121 mi
                  </div>`,
@@ -2204,17 +1322,17 @@
             );
         
     
-                marker_d3f1ebcaa6df7a8a1c7641a4280d3443.setIcon(icon_ac7f9ae6cbd0b1d728c131748cf5b60f);
+                marker_3a23e5e94592565d255aa6f9462c024c.setIcon(icon_669361e2f7a912ae883034d302cb7c24);
             
     
-            var marker_9d362ec4e1d1dbf2242308dcb3de5d6d = L.marker(
+            var marker_af9e43036a3b75aaf1f3b30d2f010df2 = L.marker(
                 [33.48007406818627, -88.53833595765305],
                 {
 }
-            ).addTo(feature_group_572e2f2dad5755ed9ffc739778b39707);
+            ).addTo(feature_group_37c4badd522fc20cb7ed73e7c6da7bb7);
         
     
-            var icon_b144f91d13b1d3d7b7536ce6988d8c15 = L.AwesomeMarkers.icon(
+            var icon_3b7f09ce383281400215557ca547b2ed = L.AwesomeMarkers.icon(
                 {
   "markerColor": "cadetblue",
   "iconColor": "white",
@@ -2225,24 +1343,24 @@
             );
         
     
-        var popup_8b514befcaf3ee86ad3a98dee0da5152 = L.popup({
+        var popup_e3ee97c24d34490656413fc4f767be90 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_1db29afd17c28e4dd5b45fed5830145e = $(`<div id="html_1db29afd17c28e4dd5b45fed5830145e" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED STEEL CULVERT</b><br><b>Lowndes County/117</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=117' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_8b514befcaf3ee86ad3a98dee0da5152.setContent(html_1db29afd17c28e4dd5b45fed5830145e);
+                var html_5ee6be7a1d7a0a7cd3bc541ad5e225c5 = $(`<div id="html_5ee6be7a1d7a0a7cd3bc541ad5e225c5" style="width: 100.0%; height: 100.0%;"><b>Lowndes County — CORRUGATED STEEL CULVERT</b><br><b>Lowndes County/117</b> &middot; Lowndes (MSLOCAL) &middot; ~121 mi<br>Bids 2026-12-21<br><a href='https://lowndescountyms.com/bids.aspx?bidID=117' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_e3ee97c24d34490656413fc4f767be90.setContent(html_5ee6be7a1d7a0a7cd3bc541ad5e225c5);
             
         
 
-        marker_9d362ec4e1d1dbf2242308dcb3de5d6d.bindPopup(popup_8b514befcaf3ee86ad3a98dee0da5152)
+        marker_af9e43036a3b75aaf1f3b30d2f010df2.bindPopup(popup_e3ee97c24d34490656413fc4f767be90)
         ;
 
         
     
     
-            marker_9d362ec4e1d1dbf2242308dcb3de5d6d.bindTooltip(
+            marker_af9e43036a3b75aaf1f3b30d2f010df2.bindTooltip(
                 `<div>
                      Lowndes County/117 &middot; Lowndes ~121 mi
                  </div>`,
@@ -2252,26 +1370,716 @@
             );
         
     
-                marker_9d362ec4e1d1dbf2242308dcb3de5d6d.setIcon(icon_b144f91d13b1d3d7b7536ce6988d8c15);
+                marker_af9e43036a3b75aaf1f3b30d2f010df2.setIcon(icon_3b7f09ce383281400215557ca547b2ed);
             
     
-            feature_group_572e2f2dad5755ed9ffc739778b39707.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            feature_group_37c4badd522fc20cb7ed73e7c6da7bb7.addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var feature_group_5660473781ead45d85d2b0c3bdfdfda2 = L.featureGroup(
+            var feature_group_d24fd0f1e46a6d21bb97ee20c724aa35 = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_4ab84f6e26f12684cff93de28712c0e1 = L.marker(
+            var marker_467b622f7b5a7b18b200e0029c9acfc4 = L.marker(
+                [31.63333, -89.5489],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_8d4a81e2da0dd54597a7f4f75f879101 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8bb4094fafb728d7b523fd6c71c14115 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42c46952e5c7d642bf9644a6204a04ec = $(`<div id="html_42c46952e5c7d642bf9644a6204a04ec" style="width: 100.0%; height: 100.0%;"><b>0.193 mi. of Bridge and Gravel Approaches</b><br><b>LSBP-16(26)</b> &middot; Covington (MSAID) &middot; ~67 mi<br>Bids 2027-01-04<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-16(26).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_8bb4094fafb728d7b523fd6c71c14115.setContent(html_42c46952e5c7d642bf9644a6204a04ec);
+            
+        
+
+        marker_467b622f7b5a7b18b200e0029c9acfc4.bindPopup(popup_8bb4094fafb728d7b523fd6c71c14115)
+        ;
+
+        
+    
+    
+            marker_467b622f7b5a7b18b200e0029c9acfc4.bindTooltip(
+                `<div>
+                     LSBP-16(26) &middot; Covington ~67 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_467b622f7b5a7b18b200e0029c9acfc4.setIcon(icon_8d4a81e2da0dd54597a7f4f75f879101);
+            
+    
+            var marker_28f13da52d028b7639581023a3b70c74 = L.marker(
+                [34.36521, -89.96307],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_0b3217b6f60ed5fd2e99cdb2f5034939 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f0a80e9c3f3b7583a5d58a5391b2e39 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_10f4ed2af22688fef25a3dbdabda1ef1 = $(`<div id="html_10f4ed2af22688fef25a3dbdabda1ef1" style="width: 100.0%; height: 100.0%;"><b>0.136 mi. of Bridge and Approaches</b><br><b>SABP-54(01)</b> &middot; Panola (MSAID) &middot; ~131 mi<br>Bids 2027-01-08<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SABP-54(01).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_3f0a80e9c3f3b7583a5d58a5391b2e39.setContent(html_10f4ed2af22688fef25a3dbdabda1ef1);
+            
+        
+
+        marker_28f13da52d028b7639581023a3b70c74.bindPopup(popup_3f0a80e9c3f3b7583a5d58a5391b2e39)
+        ;
+
+        
+    
+    
+            marker_28f13da52d028b7639581023a3b70c74.bindTooltip(
+                `<div>
+                     SABP-54(01) &middot; Panola ~131 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_28f13da52d028b7639581023a3b70c74.setIcon(icon_0b3217b6f60ed5fd2e99cdb2f5034939);
+            
+    
+            var marker_26b4fff89e313d748e2e7fecb3764ffe = L.marker(
+                [33.54979, -90.29493],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_16f01f2937f44908ee7944fe47e4d915 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2105e615dcf12295faf66b67102ac3d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bb85d1168a7a6bfd9204519930498805 = $(`<div id="html_bb85d1168a7a6bfd9204519930498805" style="width: 100.0%; height: 100.0%;"><b>0.181 mi. of Bridge and Approaches</b><br><b>SAP-42(69)</b> &middot; Leflore (MSAID) &middot; ~75 mi<br>Bids 2027-01-11<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SAP-42(69).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_c2105e615dcf12295faf66b67102ac3d.setContent(html_bb85d1168a7a6bfd9204519930498805);
+            
+        
+
+        marker_26b4fff89e313d748e2e7fecb3764ffe.bindPopup(popup_c2105e615dcf12295faf66b67102ac3d)
+        ;
+
+        
+    
+    
+            marker_26b4fff89e313d748e2e7fecb3764ffe.bindTooltip(
+                `<div>
+                     SAP-42(69) &middot; Leflore ~75 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_26b4fff89e313d748e2e7fecb3764ffe.setIcon(icon_16f01f2937f44908ee7944fe47e4d915);
+            
+    
+            var marker_7c10c12dc797cc588c8d5d4854f35dda = L.marker(
+                [31.20393, -90.79554],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_8d32cdd24fdbcfe566ebb2a7f2dc950d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_116d60187c8f2ce4df0f820e6d2de19b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b9bb122b96fdc2f848fde4d5535aa8b = $(`<div id="html_7b9bb122b96fdc2f848fde4d5535aa8b" style="width: 100.0%; height: 100.0%;"><b>0.161 mi. of Bridge and Gravel Approaches</b><br><b>LSBP-03(27)</b> &middot; Amite (MSAID) &middot; ~96 mi<br>Bids 2027-02-01<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-03(27).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_116d60187c8f2ce4df0f820e6d2de19b.setContent(html_7b9bb122b96fdc2f848fde4d5535aa8b);
+            
+        
+
+        marker_7c10c12dc797cc588c8d5d4854f35dda.bindPopup(popup_116d60187c8f2ce4df0f820e6d2de19b)
+        ;
+
+        
+    
+    
+            marker_7c10c12dc797cc588c8d5d4854f35dda.bindTooltip(
+                `<div>
+                     LSBP-03(27) &middot; Amite ~96 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7c10c12dc797cc588c8d5d4854f35dda.setIcon(icon_8d32cdd24fdbcfe566ebb2a7f2dc950d);
+            
+    
+            var marker_b3fc7667013ea4fd78b543f80605e217 = L.marker(
+                [33.07872, -89.03739],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_53c3af0f4dba69b41e07e784725af492 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00cdf2f4168ab582af099de948f8b0b6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b79a00064a4987755e54084dcae42923 = $(`<div id="html_b79a00064a4987755e54084dcae42923" style="width: 100.0%; height: 100.0%;"><b>0.142 mi. of Box Bridge and Gravel Approaches</b><br><b>LSBP-80(15)</b> &middot; Winston (MSAID) &middot; ~77 mi<br>Bids 2027-02-01<br><a href='https://www.osarc.ms.gov/Docs/proj_info/LSBP-80(15).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_00cdf2f4168ab582af099de948f8b0b6.setContent(html_b79a00064a4987755e54084dcae42923);
+            
+        
+
+        marker_b3fc7667013ea4fd78b543f80605e217.bindPopup(popup_00cdf2f4168ab582af099de948f8b0b6)
+        ;
+
+        
+    
+    
+            marker_b3fc7667013ea4fd78b543f80605e217.bindTooltip(
+                `<div>
+                     LSBP-80(15) &middot; Winston ~77 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b3fc7667013ea4fd78b543f80605e217.setIcon(icon_53c3af0f4dba69b41e07e784725af492);
+            
+    
+            var marker_4e893b17479a97522a3e186fc2c36983 = L.marker(
+                [32.63437, -90.03416],
+                {
+}
+            ).addTo(feature_group_d24fd0f1e46a6d21bb97ee20c724aa35);
+        
+    
+            var icon_ad73a15d308e0f20227c64321bcae69c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_891564f5170dbe43cea138ab2018f238 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ffd01c2cabd7ef074112355c5847821a = $(`<div id="html_ffd01c2cabd7ef074112355c5847821a" style="width: 100.0%; height: 100.0%;"><b>0.074 mi. of Bridge and Approaches</b><br><b>SABP-45(01)</b> &middot; Madison (MSAID) &middot; ~13 mi<br>Bids 2027-02-09<br><a href='https://www.osarc.ms.gov/Docs/proj_info/SABP-45(01).pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_891564f5170dbe43cea138ab2018f238.setContent(html_ffd01c2cabd7ef074112355c5847821a);
+            
+        
+
+        marker_4e893b17479a97522a3e186fc2c36983.bindPopup(popup_891564f5170dbe43cea138ab2018f238)
+        ;
+
+        
+    
+    
+            marker_4e893b17479a97522a3e186fc2c36983.bindTooltip(
+                `<div>
+                     SABP-45(01) &middot; Madison ~13 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4e893b17479a97522a3e186fc2c36983.setIcon(icon_ad73a15d308e0f20227c64321bcae69c);
+            
+    
+            feature_group_d24fd0f1e46a6d21bb97ee20c724aa35.addTo(map_2dea47b364d66cafb04c7b886d25c904);
+        
+    
+            var feature_group_ec2b96d46e9b2d436e7767f77e1c74e0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_a5ee5f07f00238371470145e11ee9e82 = L.marker(
+                [30.54393, -91.09313],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_cd86bfe72a8ee341173ca01503d65ce8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f1608cae1f143e1c3eeedb6d8b51068d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3fffca3da0560c21d1b43cfd16cc6ad9 = $(`<div id="html_3fffca3da0560c21d1b43cfd16cc6ad9" style="width: 100.0%; height: 100.0%;"><b>LA 327-S: BAYOU FOUNTAIN</b><br><b>H.002337.6</b> &middot; East Baton Rouge (LADOTD) &middot; ~144 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_0:~:text=LA%20327-S%3A%20BAYOU%20FOUNTAIN' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_f1608cae1f143e1c3eeedb6d8b51068d.setContent(html_3fffca3da0560c21d1b43cfd16cc6ad9);
+            
+        
+
+        marker_a5ee5f07f00238371470145e11ee9e82.bindPopup(popup_f1608cae1f143e1c3eeedb6d8b51068d)
+        ;
+
+        
+    
+    
+            marker_a5ee5f07f00238371470145e11ee9e82.bindTooltip(
+                `<div>
+                     H.002337.6 &middot; East Baton Rouge ~144 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a5ee5f07f00238371470145e11ee9e82.setIcon(icon_cd86bfe72a8ee341173ca01503d65ce8);
+            
+    
+            var marker_1849e92018c58aae2287f91de63f017b = L.marker(
+                [30.20644, -90.9125],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_9c4848ba7c4ba031ccf118f24fccbd34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b4824a9d8265db4d4c4def11185890ef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f115efbc19ff131963011f927292e257 = $(`<div id="html_f115efbc19ff131963011f927292e257" style="width: 100.0%; height: 100.0%;"><b>LA 933: HENDERSON BAYOU BRIDGE</b><br><b>H.012607.6</b> &middot; Ascension (LADOTD) &middot; ~163 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_2:~:text=LA%20933%3A%20HENDERSON%20BAYOU%20BRIDGE' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_b4824a9d8265db4d4c4def11185890ef.setContent(html_f115efbc19ff131963011f927292e257);
+            
+        
+
+        marker_1849e92018c58aae2287f91de63f017b.bindPopup(popup_b4824a9d8265db4d4c4def11185890ef)
+        ;
+
+        
+    
+    
+            marker_1849e92018c58aae2287f91de63f017b.bindTooltip(
+                `<div>
+                     H.012607.6 &middot; Ascension ~163 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1849e92018c58aae2287f91de63f017b.setIcon(icon_9c4848ba7c4ba031ccf118f24fccbd34);
+            
+    
+            var marker_4b21ca9ba2a427e69b64650083fb368e = L.marker(
+                [29.33413, -90.84367],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_7ce24d8af781a90a754e455cbd7efd3f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f79bd4e040071aaf94c5f29d9f0b172 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c32f06d7504e2ec20e590ada97b89b91 = $(`<div id="html_c32f06d7504e2ec20e590ada97b89b91" style="width: 100.0%; height: 100.0%;"><b>COUNTRY ESTATES DR. OVER ST. LOUIS BAYOU</b><br><b>H.013199.6</b> &middot; Terrebonne (LADOTD) &middot; ~221 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_3:~:text=COUNTRY%20ESTATES%20DR.%20OVER%20ST.%20LOUIS%20BAYOU' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_7f79bd4e040071aaf94c5f29d9f0b172.setContent(html_c32f06d7504e2ec20e590ada97b89b91);
+            
+        
+
+        marker_4b21ca9ba2a427e69b64650083fb368e.bindPopup(popup_7f79bd4e040071aaf94c5f29d9f0b172)
+        ;
+
+        
+    
+    
+            marker_4b21ca9ba2a427e69b64650083fb368e.bindTooltip(
+                `<div>
+                     H.013199.6 &middot; Terrebonne ~221 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4b21ca9ba2a427e69b64650083fb368e.setIcon(icon_7ce24d8af781a90a754e455cbd7efd3f);
+            
+    
+            var marker_2d18ab41b27a715b8c1abf53fe7af535 = L.marker(
+                [30.82254, -90.70831],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_7246fc083a1a21ff7a9648b6e8145ad5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e6a02cc16fa942659a0da27bb07a950 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3daff3faf5f67452e5daf394c22b22bb = $(`<div id="html_3daff3faf5f67452e5daf394c22b22bb" style="width: 100.0%; height: 100.0%;"><b>LA 10 SPUR, LA 1042: BRS NEAR GREENSBURG</b><br><b>H.013982.6</b> &middot; St. Helena (LADOTD) &middot; ~119 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_5:~:text=LA%2010%20SPUR%2C%20LA%201042%3A%20BRS%20NEAR%20GREENSBURG' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_9e6a02cc16fa942659a0da27bb07a950.setContent(html_3daff3faf5f67452e5daf394c22b22bb);
+            
+        
+
+        marker_2d18ab41b27a715b8c1abf53fe7af535.bindPopup(popup_9e6a02cc16fa942659a0da27bb07a950)
+        ;
+
+        
+    
+    
+            marker_2d18ab41b27a715b8c1abf53fe7af535.bindTooltip(
+                `<div>
+                     H.013982.6 &middot; St. Helena ~119 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d18ab41b27a715b8c1abf53fe7af535.setIcon(icon_7246fc083a1a21ff7a9648b6e8145ad5);
+            
+    
+            var marker_f25191657122a516523df7e187fdcca1 = L.marker(
+                [30.2915, -92.41104],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_3409666b4de5268a3e73b726f7e1f870 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e12b5c3d529805709bf226bce341bd7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a035277ca166d7e501f8c228ece992b8 = $(`<div id="html_a035277ca166d7e501f8c228ece992b8" style="width: 100.0%; height: 100.0%;"><b>LA 3116: CREEK BRIDGES</b><br><b>H.016312.6</b> &middot; Acadia (LADOTD) &middot; ~201 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_11:~:text=LA%203116%3A%20CREEK%20BRIDGES' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_2e12b5c3d529805709bf226bce341bd7.setContent(html_a035277ca166d7e501f8c228ece992b8);
+            
+        
+
+        marker_f25191657122a516523df7e187fdcca1.bindPopup(popup_2e12b5c3d529805709bf226bce341bd7)
+        ;
+
+        
+    
+    
+            marker_f25191657122a516523df7e187fdcca1.bindTooltip(
+                `<div>
+                     H.016312.6 &middot; Acadia ~201 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f25191657122a516523df7e187fdcca1.setIcon(icon_3409666b4de5268a3e73b726f7e1f870);
+            
+    
+            var marker_465f890e86db267c2ec5b5425aac74b8 = L.marker(
+                [32.30429, -92.5617],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_4fe7c1cf044ee22afb92b5b0011fd931 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_beb4cd88cf9f112e4e48662ee36204c1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_634c0cc8565650701327ac4b803649fa = $(`<div id="html_634c0cc8565650701327ac4b803649fa" style="width: 100.0%; height: 100.0%;"><b>LA 542: CREEK BRIDGES</b><br><b>H.016319.6</b> &middot; Jackson (LADOTD) &middot; ~142 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_12:~:text=LA%20542%3A%20CREEK%20BRIDGES' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_beb4cd88cf9f112e4e48662ee36204c1.setContent(html_634c0cc8565650701327ac4b803649fa);
+            
+        
+
+        marker_465f890e86db267c2ec5b5425aac74b8.bindPopup(popup_beb4cd88cf9f112e4e48662ee36204c1)
+        ;
+
+        
+    
+    
+            marker_465f890e86db267c2ec5b5425aac74b8.bindTooltip(
+                `<div>
+                     H.016319.6 &middot; Jackson ~142 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_465f890e86db267c2ec5b5425aac74b8.setIcon(icon_4fe7c1cf044ee22afb92b5b0011fd931);
+            
+    
+            var marker_506ec8577c52db4c6c2a6cf24403025f = L.marker(
+                [30.41002, -89.95196],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_9bcc9bceb8ebb447f38f6d1779f0b0f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f0df2894b52555e06dc4e17f732701e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cdc1a0899239cca4728cd14420c431d6 = $(`<div id="html_cdc1a0899239cca4728cd14420c431d6" style="width: 100.0%; height: 100.0%;"><b>LA 36: DRAIN BRIDGE</b><br><b>H.016326.6</b> &middot; St. Tammany (LADOTD) &middot; ~143 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_13:~:text=LA%2036%3A%20DRAIN%20BRIDGE' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_5f0df2894b52555e06dc4e17f732701e.setContent(html_cdc1a0899239cca4728cd14420c431d6);
+            
+        
+
+        marker_506ec8577c52db4c6c2a6cf24403025f.bindPopup(popup_5f0df2894b52555e06dc4e17f732701e)
+        ;
+
+        
+    
+    
+            marker_506ec8577c52db4c6c2a6cf24403025f.bindTooltip(
+                `<div>
+                     H.016326.6 &middot; St. Tammany ~143 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_506ec8577c52db4c6c2a6cf24403025f.setIcon(icon_9bcc9bceb8ebb447f38f6d1779f0b0f3);
+            
+    
+            var marker_fde4910b2e4e7bfa88655c633ebd71a1 = L.marker(
+                [31.66652, -91.8467],
+                {
+}
+            ).addTo(feature_group_ec2b96d46e9b2d436e7767f77e1c74e0);
+        
+    
+            var icon_88248dc8f9b0ba6dfdf4aa171d68f400 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c02a82f49bd283843c1a911a1b3181a8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cf0afa1f3ca68f989c4f93ac4d0eb1f8 = $(`<div id="html_cf0afa1f3ca68f989c4f93ac4d0eb1f8" style="width: 100.0%; height: 100.0%;"><b>LA 124: LARTO LAKE BR AND GRADE RAISING</b><br><b>H.016481.6</b> &middot; Catahoula (LADOTD) &middot; ~114 mi<br>Bids 2027-01-13<br><a href='https://wwwapps.dotd.la.gov/engineering/lettings/bidsadvn/anhq20270113.aspx#ContentPlaceHolder2_dlResults_ToBeLetPanel_15:~:text=LA%20124%3A%20LARTO%20LAKE%20BR%20AND%20GRADE%20RAISING' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_c02a82f49bd283843c1a911a1b3181a8.setContent(html_cf0afa1f3ca68f989c4f93ac4d0eb1f8);
+            
+        
+
+        marker_fde4910b2e4e7bfa88655c633ebd71a1.bindPopup(popup_c02a82f49bd283843c1a911a1b3181a8)
+        ;
+
+        
+    
+    
+            marker_fde4910b2e4e7bfa88655c633ebd71a1.bindTooltip(
+                `<div>
+                     H.016481.6 &middot; Catahoula ~114 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fde4910b2e4e7bfa88655c633ebd71a1.setIcon(icon_88248dc8f9b0ba6dfdf4aa171d68f400);
+            
+    
+            feature_group_ec2b96d46e9b2d436e7767f77e1c74e0.addTo(map_2dea47b364d66cafb04c7b886d25c904);
+        
+    
+            var feature_group_5365270ee459a7b253e1b86602ae058c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_135d5193174740b3b54cd6598e226db0 = L.marker(
                 [34.42369, -90.85559],
                 {
 }
-            ).addTo(feature_group_5660473781ead45d85d2b0c3bdfdfda2);
+            ).addTo(feature_group_5365270ee459a7b253e1b86602ae058c);
         
     
-            var icon_c10192d5204e97d1a3adc37fb462d85e = L.AwesomeMarkers.icon(
+            var icon_459934cbd7e25421e4b12ba86e1b329b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -2282,24 +2090,24 @@
             );
         
     
-        var popup_30f74e481a83304a1a8bf5bb88a2daea = L.popup({
+        var popup_b0c59ab0d884177c4cb82cd74fbec8d2 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_dfccae9ebd987010ede3876b56e3cdec = $(`<div id="html_dfccae9ebd987010ede3876b56e3cdec" style="width: 100.0%; height: 100.0%;"><b>Hwy. 49 Mississippi River Bridge Rehab. (S) — Rehabilitate the mississippi river bridge including deck replacement and polymer ove</b><br><b>110812</b> &middot; Phillips (ARDOT) &middot; ~141 mi<br>Bids 2027-01-20<br><a href='https://media.ark.org/ardot/110812_4-proposal.pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_30f74e481a83304a1a8bf5bb88a2daea.setContent(html_dfccae9ebd987010ede3876b56e3cdec);
+                var html_5ab16163f51e180f27025873555570fc = $(`<div id="html_5ab16163f51e180f27025873555570fc" style="width: 100.0%; height: 100.0%;"><b>Hwy. 49 Mississippi River Bridge Rehab. (S) — Rehabilitate the mississippi river bridge including deck replacement and polymer ove</b><br><b>110812</b> &middot; Phillips (ARDOT) &middot; ~141 mi<br>Bids 2027-01-20<br><a href='https://media.ark.org/ardot/110812_4-proposal.pdf' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_b0c59ab0d884177c4cb82cd74fbec8d2.setContent(html_5ab16163f51e180f27025873555570fc);
             
         
 
-        marker_4ab84f6e26f12684cff93de28712c0e1.bindPopup(popup_30f74e481a83304a1a8bf5bb88a2daea)
+        marker_135d5193174740b3b54cd6598e226db0.bindPopup(popup_b0c59ab0d884177c4cb82cd74fbec8d2)
         ;
 
         
     
     
-            marker_4ab84f6e26f12684cff93de28712c0e1.bindTooltip(
+            marker_135d5193174740b3b54cd6598e226db0.bindTooltip(
                 `<div>
                      110812 &middot; Phillips ~141 mi
                  </div>`,
@@ -2309,323 +2117,26 @@
             );
         
     
-                marker_4ab84f6e26f12684cff93de28712c0e1.setIcon(icon_c10192d5204e97d1a3adc37fb462d85e);
+                marker_135d5193174740b3b54cd6598e226db0.setIcon(icon_459934cbd7e25421e4b12ba86e1b329b);
             
     
-            feature_group_5660473781ead45d85d2b0c3bdfdfda2.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            feature_group_5365270ee459a7b253e1b86602ae058c.addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            var feature_group_61908f5adc19264795bba60201cb5c79 = L.featureGroup(
+            var feature_group_4ac6383f1a3c9c39be2727a7e52c325f = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_c88c5eadd8b5f23510d08764ecf5f6f0 = L.marker(
-                [36.25664, -85.94191],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_56440d5878b659330dfc7bb7c1895071 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b44b6a4f9c8f9b8df63b3794bac73cb1 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_5400f59e1c9f53eb24649214b51d33eb = $(`<div id="html_5400f59e1c9f53eb24649214b51d33eb" style="width: 100.0%; height: 100.0%;"><b>I-40 Bridge Bundle</b><br><b>DB2605</b> &middot; Smith County (TDOT) &middot; ~355 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2605.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_b44b6a4f9c8f9b8df63b3794bac73cb1.setContent(html_5400f59e1c9f53eb24649214b51d33eb);
-            
-        
-
-        marker_c88c5eadd8b5f23510d08764ecf5f6f0.bindPopup(popup_b44b6a4f9c8f9b8df63b3794bac73cb1)
-        ;
-
-        
-    
-    
-            marker_c88c5eadd8b5f23510d08764ecf5f6f0.bindTooltip(
-                `<div>
-                     DB2605 &middot; Smith County ~355 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_c88c5eadd8b5f23510d08764ecf5f6f0.setIcon(icon_56440d5878b659330dfc7bb7c1895071);
-            
-    
-            var marker_87e033bfee03fae7f3eb074adbaef8ef = L.marker(
-                [35.96575, -88.45238],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_b1d6cf3befe8513b671cb316cbf39158 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_bbfe572b1390b8dbdc4fc9f02ef0b7d5 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_5fe926d37863c976d2139ce326cd8c42 = $(`<div id="html_5fe926d37863c976d2139ce326cd8c42" style="width: 100.0%; height: 100.0%;"><b>Bridges over I-40</b><br><b>DB2603</b> &middot; Carroll and Henderson Counties (TDOT) &middot; ~260 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2603.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_bbfe572b1390b8dbdc4fc9f02ef0b7d5.setContent(html_5fe926d37863c976d2139ce326cd8c42);
-            
-        
-
-        marker_87e033bfee03fae7f3eb074adbaef8ef.bindPopup(popup_bbfe572b1390b8dbdc4fc9f02ef0b7d5)
-        ;
-
-        
-    
-    
-            marker_87e033bfee03fae7f3eb074adbaef8ef.bindTooltip(
-                `<div>
-                     DB2603 &middot; Carroll and Henderson Counties ~260 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_87e033bfee03fae7f3eb074adbaef8ef.setIcon(icon_b1d6cf3befe8513b671cb316cbf39158);
-            
-    
-            var marker_7524b9172e956f0339c76684b6b286b9 = L.marker(
-                [35.89484, -86.89789],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_8def93cad3b4847d10de4104e7dbe951 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_a6613fd45c8856d582cc2e8512d5f83d = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_33c13129c65186547a08422505397cb1 = $(`<div id="html_33c13129c65186547a08422505397cb1" style="width: 100.0%; height: 100.0%;"><b>I-65 Widening Near June Lake Boulevard</b><br><b>DB2702</b> &middot; Williamson County (TDOT) &middot; ~301 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2702.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_a6613fd45c8856d582cc2e8512d5f83d.setContent(html_33c13129c65186547a08422505397cb1);
-            
-        
-
-        marker_7524b9172e956f0339c76684b6b286b9.bindPopup(popup_a6613fd45c8856d582cc2e8512d5f83d)
-        ;
-
-        
-    
-    
-            marker_7524b9172e956f0339c76684b6b286b9.bindTooltip(
-                `<div>
-                     DB2702 &middot; Williamson County ~301 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_7524b9172e956f0339c76684b6b286b9.setIcon(icon_8def93cad3b4847d10de4104e7dbe951);
-            
-    
-            var marker_fdbb6980fa846f91e29bcca2e58e52cd = L.marker(
-                [35.19699, -89.4138],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_fb3e67d782ce6e74c5ca601395ac81a0 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_6ce169ad763d24a916f0a1b3843f36c3 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_d833ec21c2aeb1232b88ebdd353dd2cb = $(`<div id="html_d833ec21c2aeb1232b88ebdd353dd2cb" style="width: 100.0%; height: 100.0%;"><b>Timber Bridge Bundle 2</b><br><b>DB2601</b> &middot; Fayette, Haywood, Madison (TDOT) &middot; ~193 mi<br>Design-Build · Draft Request for Proposals (RFP)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2601.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_6ce169ad763d24a916f0a1b3843f36c3.setContent(html_d833ec21c2aeb1232b88ebdd353dd2cb);
-            
-        
-
-        marker_fdbb6980fa846f91e29bcca2e58e52cd.bindPopup(popup_6ce169ad763d24a916f0a1b3843f36c3)
-        ;
-
-        
-    
-    
-            marker_fdbb6980fa846f91e29bcca2e58e52cd.bindTooltip(
-                `<div>
-                     DB2601 &middot; Fayette, Haywood, Madison ~193 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_fdbb6980fa846f91e29bcca2e58e52cd.setIcon(icon_fb3e67d782ce6e74c5ca601395ac81a0);
-            
-    
-            var marker_3e065c9b03563738515f290bde5b3a93 = L.marker(
-                [35.60606, -88.83342],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_62f42850fc56edf3d0790831ba77c4cc = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_fada1e832da6525375a6716c89ddf416 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_021af161273cb3937130ad627fbd3be9 = $(`<div id="html_021af161273cb3937130ad627fbd3be9" style="width: 100.0%; height: 100.0%;"><b>Bridge over I-40 Madison County</b><br><b>DB2606</b> &middot; Madison County (TDOT) &middot; ~229 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2606.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_fada1e832da6525375a6716c89ddf416.setContent(html_021af161273cb3937130ad627fbd3be9);
-            
-        
-
-        marker_3e065c9b03563738515f290bde5b3a93.bindPopup(popup_fada1e832da6525375a6716c89ddf416)
-        ;
-
-        
-    
-    
-            marker_3e065c9b03563738515f290bde5b3a93.bindTooltip(
-                `<div>
-                     DB2606 &middot; Madison County ~229 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_3e065c9b03563738515f290bde5b3a93.setIcon(icon_62f42850fc56edf3d0790831ba77c4cc);
-            
-    
-            var marker_62f18c7300ead84625c5ad960378c0e2 = L.marker(
-                [35.73508, -84.31409],
-                {
-}
-            ).addTo(feature_group_61908f5adc19264795bba60201cb5c79);
-        
-    
-            var icon_9daf544b20814ce24d5efc8c4c010afc = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_dcbcc36eedf235bf9636e375cb379186 = L.popup({
-  "maxWidth": 300,
-});
-
-        
-            
-                var html_4d2acce59bf2c09b6170aed5fffa4b82 = $(`<div id="html_4d2acce59bf2c09b6170aed5fffa4b82" style="width: 100.0%; height: 100.0%;"><b>I-75 Widening From Exit 81 to I-40</b><br><b>DB2607</b> &middot; Loudon County (TDOT) &middot; ~402 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2607.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_dcbcc36eedf235bf9636e375cb379186.setContent(html_4d2acce59bf2c09b6170aed5fffa4b82);
-            
-        
-
-        marker_62f18c7300ead84625c5ad960378c0e2.bindPopup(popup_dcbcc36eedf235bf9636e375cb379186)
-        ;
-
-        
-    
-    
-            marker_62f18c7300ead84625c5ad960378c0e2.bindTooltip(
-                `<div>
-                     DB2607 &middot; Loudon County ~402 mi
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_62f18c7300ead84625c5ad960378c0e2.setIcon(icon_9daf544b20814ce24d5efc8c4c010afc);
-            
-    
-            feature_group_61908f5adc19264795bba60201cb5c79.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
-        
-    
-            var feature_group_3db28eaf093748deb9a1032cc35b955e = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var marker_2f422568289b1b4ad5defbe5ea26cf57 = L.marker(
+            var marker_c78225b90bd5e8c9bc72049ae14e84a6 = L.marker(
                 [31.90251, -89.91771],
                 {
 }
-            ).addTo(feature_group_3db28eaf093748deb9a1032cc35b955e);
+            ).addTo(feature_group_4ac6383f1a3c9c39be2727a7e52c325f);
         
     
-            var icon_6284beb635d84bf6b7b13afa34a61051 = L.AwesomeMarkers.icon(
+            var icon_3019393910a009758c1fe0ecd2a5da23 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -2636,24 +2147,24 @@
             );
         
     
-        var popup_d8e7f630256080f8400dadc8c4b29ba3 = L.popup({
+        var popup_e2f0b07bb577565374cb61e11d656342 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_4d8b567035070916fcf699c58a6e57cb = $(`<div id="html_4d8b567035070916fcf699c58a6e57cb" style="width: 100.0%; height: 100.0%;"><b>Improvements to US 49 at MS 13</b><br><b>STBG-0008-02(136)</b> &middot; Simpson (MDOT) &middot; ~41 mi<br>Design-Build · Anticipated — NOI<br><a href='https://mdot.ms.gov/portal/alternative_delivery_projects' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_d8e7f630256080f8400dadc8c4b29ba3.setContent(html_4d8b567035070916fcf699c58a6e57cb);
+                var html_7a528cc4e698a29d0571d00979d0e6f8 = $(`<div id="html_7a528cc4e698a29d0571d00979d0e6f8" style="width: 100.0%; height: 100.0%;"><b>Improvements to US 49 at MS 13</b><br><b>STBG-0008-02(136)</b> &middot; Simpson (MDOT) &middot; ~41 mi<br>Design-Build · Anticipated — NOI<br><a href='https://mdot.ms.gov/portal/alternative_delivery_projects' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_e2f0b07bb577565374cb61e11d656342.setContent(html_7a528cc4e698a29d0571d00979d0e6f8);
             
         
 
-        marker_2f422568289b1b4ad5defbe5ea26cf57.bindPopup(popup_d8e7f630256080f8400dadc8c4b29ba3)
+        marker_c78225b90bd5e8c9bc72049ae14e84a6.bindPopup(popup_e2f0b07bb577565374cb61e11d656342)
         ;
 
         
     
     
-            marker_2f422568289b1b4ad5defbe5ea26cf57.bindTooltip(
+            marker_c78225b90bd5e8c9bc72049ae14e84a6.bindTooltip(
                 `<div>
                      STBG-0008-02(136) &middot; Simpson ~41 mi
                  </div>`,
@@ -2663,17 +2174,17 @@
             );
         
     
-                marker_2f422568289b1b4ad5defbe5ea26cf57.setIcon(icon_6284beb635d84bf6b7b13afa34a61051);
+                marker_c78225b90bd5e8c9bc72049ae14e84a6.setIcon(icon_3019393910a009758c1fe0ecd2a5da23);
             
     
-            var marker_0457da3d2803907239b4183838290f51 = L.marker(
+            var marker_2898c3c0c43f6a6eea9a9998ee50ae87 = L.marker(
                 [34.73884, -88.23483],
                 {
 }
-            ).addTo(feature_group_3db28eaf093748deb9a1032cc35b955e);
+            ).addTo(feature_group_4ac6383f1a3c9c39be2727a7e52c325f);
         
     
-            var icon_486d7c835213ba09b1c2f3b90bcae099 = L.AwesomeMarkers.icon(
+            var icon_3fdc62da6082a9e9727d631e820ffe8b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -2684,24 +2195,24 @@
             );
         
     
-        var popup_233f711ea17ce7a13ad7003833e9250d = L.popup({
+        var popup_3db931eac3d69c11a357301c0a795118 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_b49e8fa2113eefc9967d1a45300a574b = $(`<div id="html_b49e8fa2113eefc9967d1a45300a574b" style="width: 100.0%; height: 100.0%;"><b>Bridge Replacement on MS 25</b><br><b>STBG-0040-03(024)</b> &middot; Tishomingo (MDOT) &middot; ~191 mi<br>Design-Build · Procurement — RFQ<br><a href='https://mdot.ms.gov/portal/alternative_delivery_projects' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
-                popup_233f711ea17ce7a13ad7003833e9250d.setContent(html_b49e8fa2113eefc9967d1a45300a574b);
+                var html_4fd7a9278f42264c68841c6147044796 = $(`<div id="html_4fd7a9278f42264c68841c6147044796" style="width: 100.0%; height: 100.0%;"><b>Bridge Replacement on MS 25</b><br><b>STBG-0040-03(024)</b> &middot; Tishomingo (MDOT) &middot; ~191 mi<br>Design-Build · Procurement — RFQ<br><a href='https://mdot.ms.gov/portal/alternative_delivery_projects' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_3db931eac3d69c11a357301c0a795118.setContent(html_4fd7a9278f42264c68841c6147044796);
             
         
 
-        marker_0457da3d2803907239b4183838290f51.bindPopup(popup_233f711ea17ce7a13ad7003833e9250d)
+        marker_2898c3c0c43f6a6eea9a9998ee50ae87.bindPopup(popup_3db931eac3d69c11a357301c0a795118)
         ;
 
         
     
     
-            marker_0457da3d2803907239b4183838290f51.bindTooltip(
+            marker_2898c3c0c43f6a6eea9a9998ee50ae87.bindTooltip(
                 `<div>
                      STBG-0040-03(024) &middot; Tishomingo ~191 mi
                  </div>`,
@@ -2711,14 +2222,311 @@
             );
         
     
-                marker_0457da3d2803907239b4183838290f51.setIcon(icon_486d7c835213ba09b1c2f3b90bcae099);
+                marker_2898c3c0c43f6a6eea9a9998ee50ae87.setIcon(icon_3fdc62da6082a9e9727d631e820ffe8b);
             
     
-            feature_group_3db28eaf093748deb9a1032cc35b955e.addTo(map_d52dfdcb3c3051fb15c243e1b3abaea1);
+            feature_group_4ac6383f1a3c9c39be2727a7e52c325f.addTo(map_2dea47b364d66cafb04c7b886d25c904);
         
     
-            map_d52dfdcb3c3051fb15c243e1b3abaea1.fitBounds(
-                [[29.33413, -94.80355], [40.13686, -84.31409]],
+            var feature_group_884110e4d05b8552ffeda903da0a3707 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_c1ab14d353e979d8d4f90c465793aa2b = L.marker(
+                [35.96575, -88.45238],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_59e53ea07dbf3507be8f61f1514fb746 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4612864077b71bd4db4e7a88e40a64d5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60331c1724b60b4b0d3f478d0c313e07 = $(`<div id="html_60331c1724b60b4b0d3f478d0c313e07" style="width: 100.0%; height: 100.0%;"><b>Bridges over I-40</b><br><b>DB2603</b> &middot; Carroll and Henderson Counties (TDOT) &middot; ~260 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2603.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_4612864077b71bd4db4e7a88e40a64d5.setContent(html_60331c1724b60b4b0d3f478d0c313e07);
+            
+        
+
+        marker_c1ab14d353e979d8d4f90c465793aa2b.bindPopup(popup_4612864077b71bd4db4e7a88e40a64d5)
+        ;
+
+        
+    
+    
+            marker_c1ab14d353e979d8d4f90c465793aa2b.bindTooltip(
+                `<div>
+                     DB2603 &middot; Carroll and Henderson Counties ~260 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c1ab14d353e979d8d4f90c465793aa2b.setIcon(icon_59e53ea07dbf3507be8f61f1514fb746);
+            
+    
+            var marker_8d89f395d316c223085ed572bb9b1c33 = L.marker(
+                [35.89484, -86.89789],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_0ff71a957b6c215e206d6726a5e27eec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9b35d7bef40ba00f2876d9da19874e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_77ebd06be3fedc12040cef93f004dc9e = $(`<div id="html_77ebd06be3fedc12040cef93f004dc9e" style="width: 100.0%; height: 100.0%;"><b>I-65 Widening Near June Lake Boulevard</b><br><b>DB2702</b> &middot; Williamson County (TDOT) &middot; ~301 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2702.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_c9b35d7bef40ba00f2876d9da19874e4.setContent(html_77ebd06be3fedc12040cef93f004dc9e);
+            
+        
+
+        marker_8d89f395d316c223085ed572bb9b1c33.bindPopup(popup_c9b35d7bef40ba00f2876d9da19874e4)
+        ;
+
+        
+    
+    
+            marker_8d89f395d316c223085ed572bb9b1c33.bindTooltip(
+                `<div>
+                     DB2702 &middot; Williamson County ~301 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8d89f395d316c223085ed572bb9b1c33.setIcon(icon_0ff71a957b6c215e206d6726a5e27eec);
+            
+    
+            var marker_a07f2eb4724f6ed38027bca34de3c247 = L.marker(
+                [35.19699, -89.4138],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_828064a4e9e8a2bf7e36d7db11a706ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54538b219180ffe7c1a334a8b8ed8902 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b19606cefedbb6dbd4acf730a075d700 = $(`<div id="html_b19606cefedbb6dbd4acf730a075d700" style="width: 100.0%; height: 100.0%;"><b>Timber Bridge Bundle 2</b><br><b>DB2601</b> &middot; Fayette, Haywood, Madison (TDOT) &middot; ~193 mi<br>Design-Build · Draft Request for Proposals (RFP)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2601.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_54538b219180ffe7c1a334a8b8ed8902.setContent(html_b19606cefedbb6dbd4acf730a075d700);
+            
+        
+
+        marker_a07f2eb4724f6ed38027bca34de3c247.bindPopup(popup_54538b219180ffe7c1a334a8b8ed8902)
+        ;
+
+        
+    
+    
+            marker_a07f2eb4724f6ed38027bca34de3c247.bindTooltip(
+                `<div>
+                     DB2601 &middot; Fayette, Haywood, Madison ~193 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a07f2eb4724f6ed38027bca34de3c247.setIcon(icon_828064a4e9e8a2bf7e36d7db11a706ec);
+            
+    
+            var marker_53219c2088f8f74e04ec71fcb5c5cd8d = L.marker(
+                [35.60606, -88.83342],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_59d673152e0d0e4b91ae7397a48edf53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b8ca94c5102ed54393a25ed6fa45945 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_07dd65e7e5620731e86e480507866d39 = $(`<div id="html_07dd65e7e5620731e86e480507866d39" style="width: 100.0%; height: 100.0%;"><b>Bridge over I-40 Madison County</b><br><b>DB2606</b> &middot; Madison County (TDOT) &middot; ~229 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2606.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_0b8ca94c5102ed54393a25ed6fa45945.setContent(html_07dd65e7e5620731e86e480507866d39);
+            
+        
+
+        marker_53219c2088f8f74e04ec71fcb5c5cd8d.bindPopup(popup_0b8ca94c5102ed54393a25ed6fa45945)
+        ;
+
+        
+    
+    
+            marker_53219c2088f8f74e04ec71fcb5c5cd8d.bindTooltip(
+                `<div>
+                     DB2606 &middot; Madison County ~229 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_53219c2088f8f74e04ec71fcb5c5cd8d.setIcon(icon_59d673152e0d0e4b91ae7397a48edf53);
+            
+    
+            var marker_e732588096939a04de17b2604efb2ec4 = L.marker(
+                [35.73508, -84.31409],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_574def130c609281c98afc171fbdcee7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1d330075d5e96bc95be076076e352e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7a3501b5496ccf7069fd9c53a095d0fc = $(`<div id="html_7a3501b5496ccf7069fd9c53a095d0fc" style="width: 100.0%; height: 100.0%;"><b>I-75 Widening From Exit 81 to I-40</b><br><b>DB2607</b> &middot; Loudon County (TDOT) &middot; ~402 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2607.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_c1d330075d5e96bc95be076076e352e5.setContent(html_7a3501b5496ccf7069fd9c53a095d0fc);
+            
+        
+
+        marker_e732588096939a04de17b2604efb2ec4.bindPopup(popup_c1d330075d5e96bc95be076076e352e5)
+        ;
+
+        
+    
+    
+            marker_e732588096939a04de17b2604efb2ec4.bindTooltip(
+                `<div>
+                     DB2607 &middot; Loudon County ~402 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e732588096939a04de17b2604efb2ec4.setIcon(icon_574def130c609281c98afc171fbdcee7);
+            
+    
+            var marker_41efcdd86ed71c83b9c43f5658b38486 = L.marker(
+                [36.25664, -85.94191],
+                {
+}
+            ).addTo(feature_group_884110e4d05b8552ffeda903da0a3707);
+        
+    
+            var icon_5332cf0cc74fc93348f9bbfad92e1ced = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8c7595d72c0096e305c01e31808a937 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe5fbe696dd3e59149ef1ed85463525a = $(`<div id="html_fe5fbe696dd3e59149ef1ed85463525a" style="width: 100.0%; height: 100.0%;"><b>I-40 Bridge Bundle</b><br><b>DB2605</b> &middot; Smith County (TDOT) &middot; ~355 mi<br>Design-Build · Request for Qualification (RFQ)<br><a href='https://www.tn.gov/tdot/pm/programs/highway-program/alternative-delivery/design-build/db2605.html' target='_blank'>Proposal &rsaquo;</a></div>`)[0];
+                popup_f8c7595d72c0096e305c01e31808a937.setContent(html_fe5fbe696dd3e59149ef1ed85463525a);
+            
+        
+
+        marker_41efcdd86ed71c83b9c43f5658b38486.bindPopup(popup_f8c7595d72c0096e305c01e31808a937)
+        ;
+
+        
+    
+    
+            marker_41efcdd86ed71c83b9c43f5658b38486.bindTooltip(
+                `<div>
+                     DB2605 &middot; Smith County ~355 mi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41efcdd86ed71c83b9c43f5658b38486.setIcon(icon_5332cf0cc74fc93348f9bbfad92e1ced);
+            
+    
+            feature_group_884110e4d05b8552ffeda903da0a3707.addTo(map_2dea47b364d66cafb04c7b886d25c904);
+        
+    
+            map_2dea47b364d66cafb04c7b886d25c904.fitBounds(
+                [[29.33413, -95.21907], [40.34562, -84.31409]],
                 {"padding": [18, 18]}
             );
         
